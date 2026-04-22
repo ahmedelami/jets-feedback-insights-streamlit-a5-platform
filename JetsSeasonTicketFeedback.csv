@@ -1,0 +1,501 @@
+ResponseID,Section,TicketPackage,MemberSince,Attendance,PrimaryReason,AgeGroup,ArenaCleanlinessRating,SeatComfortRating,SightlinesRating,ArenaAtmosphereRating,BathroomCleanlinessRating,ParkingRating,JumbotronRating,FoodQualityRating,FoodVarietyRating,FoodValueRating,BeverageSelectionRating,ConcessionWaitRating,TeamPerformanceRating,CoachingRating,PlayerEffortRating,SeasonExpectationsRating,RosterMovesRating,GoaltendingRating,GameEntertainmentRating,StaffFriendlinessRating,MerchandiseRating,DigitalExperienceRating,EntryProcessRating,OverallExperienceRating,WouldRenew,AvgGameSpend,FacilityScore,FoodScore,TeamScore,FanExperienceScore,WouldRenewHL
+1,Lower Bowl,Half Season,2016-2019,Occasional (<50%),Die-Hard Fan,25-34,4,4,5,4,4,2,4,2,3,4,5,4,1,2,2,1,2,4,5,4,5,1,3,3,3,54.69,4.17,3.6,2.0,3.6,0
+2,Lower Bowl,Half Season,2024-Present,About Half,Social/Entertainment,18-24,4,4,4,5,3,3,5,4,3,2,2,3,3,4,4,2,3,3,4,4,5,4,4,4,3,37.95,4.17,2.8,3.17,4.2,0
+3,Upper Bowl,Full Season,2024-Present,About Half,Social/Entertainment,35-44,5,3,3,4,4,3,5,2,2,3,3,3,3,3,3,2,2,4,2,4,3,5,2,3,4,26.64,4.0,2.6,2.83,3.2,1
+4,Suite,Quarter Season,2012-2015,Occasional (<50%),Die-Hard Fan,45-54,5,4,3,5,5,3,4,4,4,4,5,4,1,2,3,2,1,2,5,5,4,5,4,2,3,60.19,4.33,4.2,1.83,4.6,0
+5,Lower Bowl,Full Season,2020-2023,About Half,Family Outing,35-44,4,4,5,5,5,3,4,3,2,1,4,1,2,3,3,1,3,3,5,5,4,4,3,4,5,46.74,4.5,2.2,2.5,4.2,1
+6,Upper Bowl,Full Season,2016-2019,Every Game,Family Outing,35-44,4,4,3,4,3,5,4,3,3,3,4,3,1,2,2,2,3,4,4,4,2,3,2,3,4,46.42,3.67,3.2,2.33,3.0,1
+7,Upper Bowl,Half Season,2016-2019,Every Game,Die-Hard Fan,25-34,4,5,4,4,3,4,4,3,4,1,4,2,2,4,4,1,1,4,4,3,4,4,4,4,3,31.18,4.0,2.8,2.67,3.8,0
+8,Lower Bowl,Quarter Season,2016-2019,Most Games (75%+),Die-Hard Fan,25-34,4,5,5,5,5,3,4,2,3,2,3,2,2,4,3,2,2,3,2,5,4,3,4,3,4,45.66,4.67,2.4,2.67,3.6,1
+9,Club Level,Half Season,2024-Present,Most Games (75%+),Corporate/Business,35-44,4,4,5,4,4,4,5,3,3,2,3,2,2,4,2,4,3,4,4,3,5,3,5,4,3,90.49,4.33,2.6,3.17,4.0,0
+10,Upper Bowl,Full Season,2016-2019,About Half,Die-Hard Fan,35-44,4,4,3,5,4,3,4,3,3,3,3,3,3,3,2,1,2,2,4,4,4,4,3,3,3,50.45,4.0,3.0,2.17,3.8,0
+11,Upper Bowl,Quarter Season,2016-2019,About Half,Family Outing,35-44,4,5,4,4,4,3,5,3,4,3,4,2,3,2,5,2,3,5,3,4,3,5,3,4,4,26.04,4.33,3.2,3.33,3.6,1
+12,Lower Bowl,Half Season,2012-2015,Occasional (<50%),Family Outing,45-54,5,3,5,4,5,4,4,3,3,1,4,3,3,1,1,1,1,5,3,4,4,4,5,4,3,51.06,4.33,2.8,2.0,4.0,0
+13,Lower Bowl,Half Season,2020-2023,Every Game,Die-Hard Fan,35-44,3,5,5,5,5,4,3,3,4,1,5,3,3,3,3,3,3,5,2,4,4,4,3,4,4,50.09,4.33,3.2,3.33,3.4,1
+14,Club Level,Full Season,2024-Present,Most Games (75%+),Family Outing,45-54,4,5,4,4,5,3,3,3,3,2,4,3,3,2,2,2,3,3,3,5,3,5,4,2,3,69.64,4.17,3.0,2.5,4.0,0
+15,Loge,Full Season,2020-2023,Most Games (75%+),Corporate/Business,35-44,5,4,5,5,4,3,4,5,3,4,3,3,2,2,4,2,3,4,3,4,5,4,3,3,3,29.57,4.5,3.6,2.83,3.8,0
+16,Suite,Quarter Season,2024-Present,About Half,Social/Entertainment,25-34,4,5,5,4,5,4,4,4,3,2,4,2,3,2,4,3,4,5,4,4,4,5,4,5,5,91.7,4.5,3.0,3.5,4.2,1
+17,Upper Bowl,Full Season,Original 2011,Most Games (75%+),Die-Hard Fan,35-44,4,4,4,5,4,2,4,3,3,4,4,4,4,2,3,1,1,4,3,4,5,3,5,4,5,36.74,4.17,3.6,2.5,4.0,1
+18,Lower Bowl,Quarter Season,2012-2015,Most Games (75%+),Corporate/Business,35-44,4,5,4,5,4,2,4,2,3,4,4,4,2,3,3,3,4,5,4,4,4,5,4,3,4,47.87,4.33,3.4,3.33,4.2,1
+19,Club Level,Full Season,2016-2019,Every Game,Social/Entertainment,35-44,3,4,4,5,3,4,5,3,4,3,3,3,3,3,4,2,4,4,4,4,4,4,4,3,4,74.25,4.0,3.2,3.33,4.0,1
+20,Upper Bowl,Half Season,2016-2019,Every Game,Die-Hard Fan,25-34,5,5,3,5,4,4,4,4,2,3,4,4,2,2,3,2,1,2,4,3,4,3,4,4,3,38.48,4.33,3.4,2.0,3.6,0
+21,Loge,Full Season,2012-2015,Occasional (<50%),Die-Hard Fan,25-34,5,4,3,5,4,2,4,3,5,3,5,4,2,2,4,2,2,3,4,5,4,5,4,4,5,47.38,4.17,4.0,2.5,4.4,1
+22,Suite,Quarter Season,2012-2015,Most Games (75%+),Die-Hard Fan,35-44,5,4,4,5,5,3,5,4,3,2,5,3,2,2,2,1,1,4,3,4,4,4,5,4,5,95.46,4.67,3.4,2.0,4.0,1
+23,Upper Bowl,Half Season,2020-2023,Most Games (75%+),Social/Entertainment,35-44,5,4,4,5,5,4,4,5,3,2,3,3,4,2,3,2,2,3,5,3,3,4,4,3,3,35.65,4.5,3.2,2.67,3.8,0
+24,Upper Bowl,Quarter Season,2020-2023,Most Games (75%+),Social/Entertainment,18-24,5,4,5,5,4,4,4,3,2,3,4,3,1,2,4,3,3,4,4,5,4,4,5,4,4,35.17,4.5,3.0,2.83,4.4,1
+25,Lower Bowl,Quarter Season,2016-2019,Occasional (<50%),Die-Hard Fan,25-34,5,4,5,3,3,3,4,3,5,2,3,2,1,2,4,1,3,3,4,4,5,4,4,3,3,43.19,4.0,3.0,2.33,4.2,0
+26,Suite,Full Season,2020-2023,Most Games (75%+),Social/Entertainment,35-44,4,4,5,5,4,3,4,4,4,3,4,3,3,4,2,2,2,4,4,4,3,5,5,5,5,58.88,4.33,3.6,2.83,4.2,1
+27,Loge,Half Season,2020-2023,About Half,Die-Hard Fan,35-44,5,4,3,5,3,4,3,3,3,4,3,3,2,3,3,2,2,2,3,4,2,3,3,4,3,36.98,3.83,3.2,2.33,3.0,0
+28,Lower Bowl,Half Season,2024-Present,About Half,Social/Entertainment,45-54,5,5,4,4,4,4,4,3,4,4,4,3,4,4,3,3,2,4,4,3,4,3,4,3,3,52.47,4.33,3.6,3.33,3.6,0
+29,Lower Bowl,Half Season,Original 2011,Every Game,Corporate/Business,45-54,4,3,5,4,4,4,3,4,3,2,3,3,1,2,3,2,3,3,4,4,3,3,4,4,3,40.27,3.83,3.0,2.33,3.6,0
+30,Upper Bowl,Half Season,Original 2011,Most Games (75%+),Die-Hard Fan,35-44,4,5,2,5,3,3,5,1,3,4,4,3,2,1,2,2,1,3,2,3,4,3,3,3,5,24.41,4.0,3.0,1.83,3.0,1
+31,Lower Bowl,Full Season,2012-2015,About Half,Social/Entertainment,45-54,4,5,5,5,5,4,5,4,2,1,3,3,2,4,3,2,2,4,4,4,5,5,5,3,3,46.08,4.83,2.6,2.83,4.6,0
+32,Lower Bowl,Full Season,2012-2015,Most Games (75%+),Family Outing,18-24,5,4,3,5,5,4,2,4,3,3,2,3,3,2,3,2,2,2,3,4,4,5,3,3,4,61.16,4.0,3.0,2.33,3.8,1
+33,Loge,Quarter Season,2016-2019,About Half,Social/Entertainment,35-44,4,4,4,5,5,3,4,2,4,4,5,3,2,2,3,1,3,5,4,3,3,4,4,3,4,44.58,4.33,3.6,2.67,3.6,1
+34,Suite,Half Season,2016-2019,Most Games (75%+),Family Outing,35-44,4,4,4,5,4,4,3,5,3,4,3,3,2,3,2,3,2,4,3,5,2,3,3,5,4,72.34,4.0,3.6,2.67,3.2,1
+35,Upper Bowl,Full Season,2012-2015,Occasional (<50%),Corporate/Business,18-24,4,4,5,5,5,3,4,3,2,2,3,3,3,3,5,4,4,2,5,4,3,3,5,5,4,34.42,4.5,2.6,3.5,4.0,1
+36,Loge,Full Season,2024-Present,Most Games (75%+),Corporate/Business,35-44,5,4,5,5,5,4,4,4,2,3,4,2,2,2,3,4,3,3,4,5,3,4,3,4,4,47.67,4.67,3.0,2.83,3.8,1
+37,Lower Bowl,Half Season,Original 2011,Most Games (75%+),Die-Hard Fan,55+,4,5,4,5,4,4,4,3,2,2,3,3,2,1,3,2,2,2,3,4,4,5,5,3,5,38.48,4.33,2.6,2.0,4.2,1
+38,Club Level,Full Season,2024-Present,Most Games (75%+),Family Outing,25-34,5,4,3,5,5,3,3,4,5,3,4,4,4,2,4,3,2,5,3,3,4,3,2,4,2,39.8,4.17,4.0,3.33,3.0,0
+39,Lower Bowl,Mini Pack,2012-2015,About Half,Die-Hard Fan,25-34,5,4,4,4,4,3,5,2,2,3,3,3,1,1,3,3,1,3,4,3,4,3,5,3,2,53.51,4.33,2.6,2.0,3.8,0
+40,Lower Bowl,Half Season,2016-2019,Occasional (<50%),Social/Entertainment,25-34,5,3,5,4,4,4,5,5,2,3,4,4,2,2,2,3,2,2,4,3,3,4,3,4,3,46.6,4.33,3.6,2.17,3.4,0
+41,Upper Bowl,Half Season,2012-2015,Most Games (75%+),Social/Entertainment,45-54,5,4,4,5,4,2,5,3,4,3,3,3,3,4,3,3,1,4,4,4,5,3,4,4,5,38.8,4.5,3.2,3.0,4.0,1
+42,Loge,Full Season,2020-2023,About Half,Family Outing,35-44,4,4,5,5,4,4,5,3,3,4,3,4,2,2,2,1,2,3,3,4,2,4,4,2,4,63.07,4.5,3.4,2.0,3.4,1
+43,Upper Bowl,Full Season,2024-Present,About Half,Social/Entertainment,35-44,5,4,5,5,4,4,4,3,3,3,5,3,3,3,3,1,1,4,5,4,4,4,5,4,3,24.88,4.5,3.4,2.5,4.4,0
+44,Lower Bowl,Half Season,2020-2023,Occasional (<50%),Family Outing,25-34,4,5,5,5,2,3,5,3,3,3,4,3,3,3,4,3,4,4,4,5,4,4,5,4,5,48.69,4.33,3.2,3.5,4.4,1
+45,Loge,Quarter Season,2024-Present,Most Games (75%+),Die-Hard Fan,25-34,3,4,4,4,5,5,5,4,4,4,5,1,2,2,2,2,3,3,2,3,2,3,5,3,3,40.28,4.17,3.6,2.33,3.0,0
+46,Upper Bowl,Full Season,2024-Present,Every Game,Social/Entertainment,55+,4,4,3,5,1,3,5,2,4,4,4,3,1,3,3,1,3,4,4,3,2,5,3,3,4,36.6,3.67,3.4,2.5,3.4,1
+47,Club Level,Mini Pack,Original 2011,About Half,Corporate/Business,25-34,5,4,5,5,5,4,5,4,5,3,3,2,3,2,5,3,4,5,3,4,4,4,5,5,5,67.06,4.83,3.4,3.67,4.0,1
+48,Lower Bowl,Half Season,2016-2019,Every Game,Social/Entertainment,55+,3,5,5,5,5,3,5,3,4,3,5,4,2,3,4,3,2,3,4,4,4,4,4,3,3,40.17,4.67,3.8,2.83,4.0,0
+49,Lower Bowl,Full Season,2012-2015,Most Games (75%+),Die-Hard Fan,25-34,5,5,4,4,4,1,5,3,4,2,5,4,3,1,3,1,2,1,4,5,4,4,3,4,3,41.82,4.5,3.6,1.83,4.0,0
+50,Upper Bowl,Quarter Season,2016-2019,Every Game,Social/Entertainment,18-24,5,3,5,5,4,4,5,4,3,2,3,3,2,1,4,1,2,4,4,4,4,5,4,3,4,47.42,4.5,3.0,2.33,4.2,1
+51,Club Level,Mini Pack,2012-2015,Every Game,Die-Hard Fan,45-54,3,4,4,5,5,3,4,4,4,3,4,4,3,1,2,3,2,4,2,5,5,4,3,3,3,54.13,4.17,3.8,2.5,3.8,0
+52,Lower Bowl,Half Season,2016-2019,Every Game,Corporate/Business,55+,4,4,5,5,4,3,4,4,3,3,3,3,3,3,3,3,3,2,4,5,3,4,3,3,3,49.01,4.33,3.2,2.83,3.8,0
+53,Upper Bowl,Half Season,2020-2023,Every Game,Die-Hard Fan,25-34,4,5,5,3,4,3,4,3,3,4,4,3,2,2,4,2,3,4,5,3,4,4,3,3,3,38.28,4.17,3.4,2.83,3.8,0
+54,Lower Bowl,Mini Pack,2020-2023,Most Games (75%+),Die-Hard Fan,18-24,3,4,3,5,5,4,4,3,4,3,4,3,3,1,3,3,2,4,3,4,3,2,4,3,3,48.22,4.0,3.4,2.67,3.2,0
+55,Upper Bowl,Half Season,2016-2019,About Half,Die-Hard Fan,25-34,4,5,3,5,4,3,5,4,5,2,3,2,1,3,3,2,3,4,4,5,3,4,4,4,4,40.34,4.33,3.2,2.67,4.0,1
+56,Upper Bowl,Half Season,2020-2023,Occasional (<50%),Die-Hard Fan,45-54,4,5,4,4,3,3,3,3,5,3,4,4,2,2,3,3,3,4,3,5,4,4,4,3,3,41.59,3.83,3.8,2.83,4.0,0
+57,Loge,Quarter Season,2024-Present,Most Games (75%+),Die-Hard Fan,55+,5,5,5,4,5,4,4,4,3,2,3,1,3,2,3,1,3,3,4,4,4,3,4,3,3,65.13,4.67,2.6,2.5,3.8,0
+58,Upper Bowl,Quarter Season,2024-Present,Most Games (75%+),Family Outing,35-44,5,3,5,4,4,4,5,3,5,2,3,1,3,2,3,2,2,4,4,3,3,3,5,4,3,42.34,4.33,2.8,2.67,3.6,0
+59,Club Level,Mini Pack,2020-2023,About Half,Family Outing,45-54,4,4,5,3,4,5,4,4,4,4,3,3,2,3,2,2,3,3,3,5,4,4,4,4,5,66.25,4.0,3.6,2.5,4.0,1
+60,Suite,Half Season,2020-2023,Most Games (75%+),Social/Entertainment,35-44,3,5,5,5,4,3,4,3,2,3,4,3,2,2,3,3,2,4,4,4,3,3,3,3,3,90.26,4.33,3.0,2.67,3.4,0
+61,Lower Bowl,Half Season,2024-Present,Occasional (<50%),Die-Hard Fan,18-24,4,5,3,5,4,3,3,4,3,3,4,2,3,3,4,3,2,2,5,5,3,4,3,4,4,44.09,4.0,3.2,2.83,4.0,1
+62,Upper Bowl,Mini Pack,2016-2019,Most Games (75%+),Social/Entertainment,45-54,3,4,5,4,3,4,2,3,3,4,3,4,4,4,3,2,3,2,5,5,4,4,4,4,3,26.58,3.5,3.4,3.0,4.4,0
+63,Loge,Half Season,Original 2011,Most Games (75%+),Social/Entertainment,35-44,4,5,5,4,5,4,3,3,3,4,3,3,1,4,2,3,3,2,3,3,3,3,4,3,3,46.66,4.33,3.2,2.5,3.2,0
+64,Upper Bowl,Full Season,2024-Present,Most Games (75%+),Die-Hard Fan,35-44,5,4,2,4,3,4,4,3,4,3,4,3,4,3,3,2,1,3,3,4,4,4,3,4,4,36.77,3.67,3.4,2.67,3.6,1
+65,Suite,Half Season,2024-Present,Every Game,Social/Entertainment,45-54,5,5,3,5,5,3,5,1,4,4,4,4,3,4,2,3,1,4,4,3,5,5,4,4,4,103.15,4.67,3.4,2.83,4.2,1
+66,Upper Bowl,Mini Pack,2024-Present,Occasional (<50%),Family Outing,35-44,5,4,4,5,4,4,4,3,3,2,3,3,4,2,4,1,3,3,2,3,2,4,4,3,3,44.39,4.33,2.8,2.83,3.0,0
+67,Upper Bowl,Half Season,2024-Present,Occasional (<50%),Die-Hard Fan,45-54,5,4,5,5,4,4,4,3,4,2,3,2,3,2,2,1,2,3,5,3,5,4,3,4,3,33.41,4.5,2.8,2.17,4.0,0
+68,Upper Bowl,Full Season,2024-Present,Most Games (75%+),Social/Entertainment,45-54,4,5,4,5,5,4,4,3,4,3,3,3,2,4,4,2,3,4,4,3,3,4,4,4,3,38.77,4.5,3.2,3.17,3.6,0
+69,Club Level,Full Season,2020-2023,Every Game,Die-Hard Fan,45-54,5,5,4,5,4,4,3,4,5,4,3,4,2,3,3,2,2,3,3,5,4,3,5,3,3,79.17,4.33,4.0,2.5,4.0,0
+70,Club Level,Mini Pack,2020-2023,Occasional (<50%),Social/Entertainment,35-44,5,4,4,5,4,3,5,4,3,4,4,3,1,3,4,3,4,4,4,4,4,3,3,4,4,88.5,4.5,3.6,3.17,3.6,1
+71,Loge,Quarter Season,2020-2023,Most Games (75%+),Corporate/Business,35-44,4,4,5,5,5,4,5,4,4,3,4,4,3,3,2,1,3,4,4,5,3,4,4,4,5,71.35,4.67,3.8,2.67,4.0,1
+72,Lower Bowl,Full Season,2024-Present,Most Games (75%+),Social/Entertainment,35-44,3,5,4,3,4,4,3,3,5,4,3,2,2,2,3,3,3,3,5,4,3,3,4,4,5,49.57,3.67,3.4,2.67,3.8,1
+73,Upper Bowl,Full Season,2020-2023,Occasional (<50%),Family Outing,25-34,4,5,3,5,3,4,3,2,2,3,3,3,4,2,3,3,2,2,4,4,3,4,4,3,3,29.35,3.83,2.6,2.67,3.8,0
+74,Upper Bowl,Full Season,2016-2019,Every Game,Social/Entertainment,35-44,4,3,3,5,4,3,5,3,3,3,4,3,1,2,3,3,3,3,3,5,4,3,4,4,5,41.27,4.0,3.2,2.5,3.8,1
+75,Upper Bowl,Half Season,2020-2023,Most Games (75%+),Corporate/Business,45-54,5,4,5,5,4,3,5,2,4,2,3,4,3,2,3,3,3,3,4,4,4,4,3,3,3,37.87,4.67,3.0,2.83,3.8,0
+76,Upper Bowl,Full Season,2016-2019,Most Games (75%+),Family Outing,35-44,5,4,3,3,4,4,4,3,3,3,4,3,1,2,4,2,2,2,3,4,4,3,3,4,4,35.35,3.83,3.2,2.17,3.4,1
+77,Lower Bowl,Quarter Season,2012-2015,About Half,Family Outing,18-24,5,4,5,4,5,3,4,4,5,1,4,3,3,2,3,2,1,3,3,4,4,4,4,3,3,46.99,4.5,3.4,2.33,3.8,0
+78,Loge,Mini Pack,2024-Present,About Half,Social/Entertainment,18-24,5,4,3,4,4,3,5,3,3,3,3,3,2,3,2,3,3,3,4,3,4,3,4,2,4,45.88,4.17,3.0,2.67,3.6,1
+79,Upper Bowl,Full Season,2024-Present,Most Games (75%+),Die-Hard Fan,25-34,4,5,5,4,4,4,4,4,4,3,4,2,1,2,3,1,3,3,3,3,4,5,4,4,3,41.18,4.33,3.4,2.17,3.8,0
+80,Lower Bowl,Half Season,2016-2019,Every Game,Die-Hard Fan,18-24,5,3,5,3,4,2,4,4,2,3,4,3,2,2,3,2,1,2,5,4,3,5,4,3,4,49.71,4.0,3.2,2.0,4.2,1
+81,Loge,Full Season,2024-Present,Most Games (75%+),Social/Entertainment,35-44,5,4,4,5,4,5,5,4,3,3,4,2,3,3,3,2,3,4,4,5,3,3,3,4,4,50.57,4.5,3.2,3.0,3.6,1
+82,Upper Bowl,Half Season,2020-2023,Every Game,Die-Hard Fan,25-34,4,4,3,3,5,4,4,3,4,3,3,2,3,3,2,2,2,2,3,3,4,4,4,3,3,28.47,3.83,3.0,2.33,3.6,0
+83,Upper Bowl,Half Season,2016-2019,Most Games (75%+),Corporate/Business,45-54,4,5,4,4,4,3,4,4,4,3,5,3,3,4,3,3,2,3,5,4,4,2,4,3,4,23.23,4.17,3.8,3.0,3.8,1
+84,Upper Bowl,Mini Pack,2012-2015,About Half,Corporate/Business,25-34,4,4,4,5,3,2,4,2,3,3,3,3,3,3,3,3,4,2,5,5,3,2,3,2,5,28.82,4.0,2.8,3.0,3.6,1
+85,Lower Bowl,Full Season,2020-2023,About Half,Die-Hard Fan,18-24,4,5,5,4,5,4,4,2,4,3,3,2,2,2,3,2,2,3,4,3,3,5,4,3,5,32.09,4.5,2.8,2.33,3.8,1
+86,Loge,Full Season,2020-2023,Every Game,Social/Entertainment,25-34,5,4,4,4,5,4,4,4,5,3,3,4,3,3,4,2,3,4,4,5,3,4,4,4,5,61.98,4.33,3.8,3.17,4.0,1
+87,Club Level,Full Season,2024-Present,Every Game,Family Outing,25-34,5,5,5,5,5,4,5,4,2,3,4,3,1,3,4,3,4,4,5,3,3,5,5,4,3,60.94,5.0,3.2,3.17,4.2,0
+88,Lower Bowl,Full Season,2012-2015,Occasional (<50%),Die-Hard Fan,35-44,5,5,4,5,5,4,4,4,4,3,2,4,2,3,1,1,1,3,4,3,3,3,3,3,3,46.83,4.67,3.4,1.83,3.2,0
+89,Lower Bowl,Mini Pack,Original 2011,Every Game,Corporate/Business,55+,5,5,5,4,3,5,4,3,3,2,4,3,3,3,4,4,2,3,3,4,4,3,4,3,4,50.98,4.33,3.0,3.17,3.6,1
+90,Lower Bowl,Half Season,2012-2015,About Half,Die-Hard Fan,25-34,4,5,4,5,5,5,4,2,2,4,3,2,3,2,3,1,1,4,4,5,4,3,5,3,4,49.43,4.5,2.6,2.33,4.2,1
+91,Upper Bowl,Half Season,2024-Present,About Half,Social/Entertainment,35-44,4,5,5,5,5,4,4,4,2,3,3,2,2,3,4,3,2,4,2,3,3,4,2,3,3,36.56,4.67,2.8,3.0,2.8,0
+92,Club Level,Quarter Season,2012-2015,Most Games (75%+),Family Outing,18-24,5,4,5,4,4,3,4,3,3,3,2,3,3,2,2,1,2,4,4,4,4,2,4,3,2,59.32,4.33,2.8,2.33,3.6,0
+93,Club Level,Half Season,2016-2019,About Half,Family Outing,25-34,5,4,5,5,4,5,2,4,4,3,3,3,3,2,2,2,2,4,3,4,4,3,4,2,4,48.49,4.17,3.4,2.5,3.6,1
+94,Upper Bowl,Quarter Season,2020-2023,About Half,Social/Entertainment,55+,4,3,4,4,4,4,3,2,3,3,4,4,3,2,2,3,2,4,3,2,3,2,4,2,4,28.62,3.67,3.2,2.67,2.8,1
+95,Lower Bowl,Full Season,2024-Present,Most Games (75%+),Die-Hard Fan,45-54,4,5,4,3,4,4,4,3,3,5,3,3,2,3,3,2,1,3,5,5,3,3,2,3,3,45.88,4.0,3.4,2.33,3.6,0
+96,Club Level,Mini Pack,2012-2015,Every Game,Social/Entertainment,45-54,4,5,4,5,3,3,5,4,3,4,4,3,5,1,2,3,4,2,3,5,4,3,4,4,4,74.66,4.33,3.6,2.83,3.8,1
+97,Club Level,Quarter Season,2012-2015,Every Game,Die-Hard Fan,25-34,4,5,5,5,4,3,4,4,3,3,4,3,3,2,2,2,3,3,4,4,4,3,5,3,3,45.07,4.5,3.4,2.5,4.0,0
+98,Club Level,Half Season,2020-2023,Every Game,Corporate/Business,35-44,3,4,4,5,5,3,5,2,3,4,4,3,4,3,2,2,2,3,4,4,3,4,3,3,3,71.66,4.33,3.2,2.67,3.6,0
+99,Upper Bowl,Mini Pack,2020-2023,Every Game,Die-Hard Fan,25-34,4,4,5,5,3,4,5,2,4,2,2,4,2,3,2,1,4,4,4,5,2,4,4,3,4,23.29,4.33,2.8,2.67,3.8,1
+100,Upper Bowl,Mini Pack,2012-2015,About Half,Family Outing,45-54,4,4,5,4,3,4,4,3,4,3,4,2,3,3,4,3,3,2,5,5,3,3,3,3,3,28.39,4.0,3.2,3.0,3.8,0
+101,Upper Bowl,Full Season,2020-2023,Most Games (75%+),Corporate/Business,18-24,3,4,4,5,5,3,5,3,2,3,4,4,4,4,4,4,3,3,4,4,3,3,5,4,3,35.31,4.33,3.2,3.67,3.8,0
+102,Upper Bowl,Half Season,2012-2015,Most Games (75%+),Social/Entertainment,35-44,5,4,4,5,4,3,5,3,4,3,3,2,3,4,3,3,3,4,2,4,3,3,3,4,3,35.61,4.5,3.0,3.33,3.0,0
+103,Loge,Quarter Season,2012-2015,About Half,Die-Hard Fan,45-54,4,4,4,5,5,4,4,4,3,3,4,1,1,3,3,3,1,4,5,4,5,2,4,3,4,35.7,4.33,3.0,2.5,4.0,1
+104,Lower Bowl,Mini Pack,2012-2015,Occasional (<50%),Die-Hard Fan,18-24,4,5,4,5,5,5,5,3,3,2,4,4,2,3,3,1,2,2,4,4,3,2,4,4,5,63.34,4.67,3.2,2.17,3.4,1
+105,Suite,Half Season,2012-2015,Occasional (<50%),Social/Entertainment,45-54,5,5,5,5,4,5,3,4,5,3,4,3,3,3,3,3,3,2,4,3,5,4,3,4,3,77.19,4.5,3.8,2.83,3.8,0
+106,Upper Bowl,Full Season,2020-2023,Every Game,Social/Entertainment,55+,5,4,4,3,5,4,4,2,3,3,2,3,3,2,3,2,3,3,5,5,2,5,3,4,2,34.87,4.17,2.6,2.67,4.0,0
+107,Lower Bowl,Full Season,2020-2023,About Half,Corporate/Business,55+,4,4,4,4,4,3,5,5,3,3,4,3,2,2,3,3,2,3,3,4,3,4,5,3,3,40.56,4.17,3.6,2.5,3.8,0
+108,Lower Bowl,Quarter Season,2012-2015,Most Games (75%+),Die-Hard Fan,55+,4,4,5,5,5,5,5,3,3,2,5,4,2,3,4,2,3,2,3,4,4,3,4,2,5,44.85,4.67,3.4,2.67,3.6,1
+109,Club Level,Half Season,2016-2019,About Half,Corporate/Business,45-54,5,3,4,5,5,3,5,3,3,3,3,2,2,3,3,3,3,4,4,5,3,3,3,4,3,93.37,4.5,2.8,3.0,3.6,0
+110,Upper Bowl,Full Season,2012-2015,Every Game,Corporate/Business,25-34,4,4,2,4,4,4,4,4,3,5,3,4,3,3,3,2,1,2,5,3,1,4,3,4,3,31.67,3.67,3.8,2.33,3.2,0
+111,Suite,Full Season,Original 2011,Occasional (<50%),Social/Entertainment,55+,3,5,5,3,4,5,5,2,4,2,3,4,2,4,3,1,2,2,4,3,4,4,4,4,2,75.06,4.17,3.0,2.33,3.8,0
+112,Lower Bowl,Full Season,2024-Present,About Half,Social/Entertainment,35-44,5,5,4,4,3,5,5,5,5,3,4,2,4,1,4,1,1,3,5,5,4,4,5,3,5,40.83,4.33,3.8,2.33,4.6,1
+113,Club Level,Half Season,2020-2023,About Half,Corporate/Business,25-34,5,5,4,5,4,4,5,2,4,4,4,2,2,3,3,2,3,4,3,5,5,3,4,4,4,64.07,4.67,3.2,2.83,4.0,1
+114,Club Level,Full Season,2016-2019,About Half,Die-Hard Fan,35-44,4,4,4,5,5,2,4,4,4,4,4,3,2,1,4,1,3,3,3,5,4,4,3,3,4,74.86,4.33,3.8,2.33,3.8,1
+115,Lower Bowl,Quarter Season,Original 2011,Occasional (<50%),Die-Hard Fan,55+,4,4,4,5,4,3,4,2,3,4,5,2,2,1,3,1,1,3,3,3,4,3,4,4,4,46.17,4.17,3.2,1.83,3.4,1
+116,Club Level,Half Season,Original 2011,Most Games (75%+),Social/Entertainment,18-24,5,5,5,5,3,4,4,3,3,3,4,3,4,3,4,1,2,3,3,5,3,2,3,4,5,54.36,4.5,3.2,2.83,3.2,1
+117,Loge,Full Season,2020-2023,Every Game,Social/Entertainment,25-34,5,5,4,4,4,3,4,4,3,4,5,3,3,2,3,2,3,3,4,4,2,2,5,4,4,43.56,4.33,3.8,2.67,3.4,1
+118,Upper Bowl,Quarter Season,2024-Present,Most Games (75%+),Corporate/Business,45-54,4,5,4,5,2,4,4,3,3,4,3,3,4,4,2,3,3,3,5,4,4,3,4,3,3,39.65,4.0,3.2,3.17,4.0,0
+119,Upper Bowl,Full Season,2016-2019,Every Game,Social/Entertainment,18-24,4,5,5,3,4,5,4,3,1,1,3,2,4,2,3,2,3,4,4,4,4,2,4,3,3,35.02,4.17,2.0,3.0,3.6,0
+120,Lower Bowl,Half Season,2016-2019,About Half,Social/Entertainment,45-54,5,4,4,4,3,5,4,3,3,2,3,3,1,3,2,2,3,3,2,3,2,3,4,3,3,32.87,4.0,2.8,2.33,2.8,0
+121,Upper Bowl,Full Season,2020-2023,Most Games (75%+),Social/Entertainment,45-54,5,3,4,3,3,4,4,2,3,2,3,3,2,4,2,3,3,4,3,4,4,3,3,4,3,25.15,3.67,2.6,3.0,3.4,0
+122,Upper Bowl,Full Season,2016-2019,Most Games (75%+),Corporate/Business,35-44,5,4,5,4,4,3,4,2,3,4,2,3,4,2,3,4,3,4,3,5,3,4,4,3,3,26.03,4.33,2.8,3.33,3.8,0
+123,Lower Bowl,Quarter Season,2012-2015,Occasional (<50%),Social/Entertainment,55+,4,4,3,5,4,3,4,3,3,2,3,3,1,3,3,2,4,2,4,2,4,3,4,2,4,44.98,4.0,2.8,2.5,3.4,1
+124,Upper Bowl,Half Season,2016-2019,Most Games (75%+),Corporate/Business,25-34,4,4,5,5,3,3,4,2,3,2,5,4,3,2,3,2,3,4,4,4,4,3,3,3,4,28.02,4.17,3.2,2.83,3.6,1
+125,Lower Bowl,Mini Pack,2016-2019,Occasional (<50%),Die-Hard Fan,45-54,4,5,5,5,4,4,5,3,3,4,1,3,1,2,3,2,1,2,4,4,3,3,3,3,3,45.39,4.67,2.8,1.83,3.4,0
+126,Lower Bowl,Half Season,2024-Present,Every Game,Die-Hard Fan,25-34,5,4,4,5,5,3,3,3,2,3,3,4,2,2,3,2,2,5,3,4,3,3,3,4,4,50.54,4.33,3.0,2.67,3.2,1
+127,Upper Bowl,Full Season,2020-2023,Occasional (<50%),Social/Entertainment,25-34,5,2,4,5,4,3,4,4,3,2,3,3,3,3,4,3,3,3,4,3,4,4,3,3,3,37.07,4.0,3.0,3.17,3.6,0
+128,Upper Bowl,Half Season,2024-Present,About Half,Family Outing,25-34,4,5,4,5,2,2,5,4,3,4,4,4,2,3,3,3,2,3,4,4,5,4,5,4,5,48.66,4.17,3.8,2.67,4.4,1
+129,Lower Bowl,Full Season,2020-2023,Every Game,Die-Hard Fan,35-44,3,4,4,5,5,4,5,3,4,2,3,4,3,2,2,2,3,3,4,4,4,4,4,4,3,46.81,4.33,3.2,2.5,4.0,0
+130,Loge,Quarter Season,2016-2019,Most Games (75%+),Social/Entertainment,35-44,4,4,4,5,4,4,4,1,4,2,5,4,1,4,2,2,3,3,2,2,5,3,5,4,5,51.79,4.17,3.2,2.5,3.4,1
+131,Upper Bowl,Quarter Season,2024-Present,Most Games (75%+),Die-Hard Fan,18-24,5,5,4,5,3,4,4,3,3,3,3,3,2,1,3,2,2,4,2,4,3,4,4,4,5,39.58,4.33,3.0,2.33,3.4,1
+132,Loge,Full Season,2020-2023,Occasional (<50%),Die-Hard Fan,18-24,5,5,5,4,5,4,4,2,3,3,2,2,2,2,4,1,2,2,3,4,4,3,4,3,5,52.88,4.67,2.4,2.17,3.6,1
+133,Upper Bowl,Half Season,2016-2019,About Half,Die-Hard Fan,55+,4,4,3,3,3,4,4,3,3,4,3,3,3,1,3,3,2,5,5,3,2,4,4,3,3,29.87,3.5,3.2,2.83,3.6,0
+134,Lower Bowl,Half Season,2024-Present,Occasional (<50%),Social/Entertainment,25-34,4,5,3,5,3,3,4,4,4,3,4,4,3,3,3,1,2,3,2,4,4,5,2,3,3,32.64,4.0,3.8,2.5,3.4,0
+135,Lower Bowl,Full Season,2020-2023,Most Games (75%+),Social/Entertainment,35-44,3,3,4,4,4,3,4,2,3,2,3,2,3,1,1,2,2,4,3,4,3,4,3,3,4,40.47,3.67,2.4,2.17,3.4,1
+136,Upper Bowl,Full Season,2024-Present,Occasional (<50%),Die-Hard Fan,45-54,5,4,5,4,4,3,4,2,3,3,2,5,3,2,3,3,2,2,4,4,3,4,3,4,3,27.7,4.33,3.0,2.5,3.6,0
+137,Upper Bowl,Half Season,2020-2023,Most Games (75%+),Corporate/Business,25-34,4,5,4,5,5,3,4,4,3,4,3,3,2,4,4,2,2,4,4,3,3,4,4,4,5,26.61,4.5,3.4,3.0,3.6,1
+138,Lower Bowl,Half Season,2016-2019,Occasional (<50%),Die-Hard Fan,18-24,5,4,5,5,4,3,5,3,3,2,2,2,2,1,3,1,2,3,4,5,4,5,3,3,2,46.28,4.67,2.4,2.0,4.2,0
+139,Club Level,Half Season,2012-2015,Occasional (<50%),Die-Hard Fan,45-54,5,5,4,4,4,3,4,4,4,2,3,3,2,1,3,1,2,2,4,4,4,3,4,2,3,55.59,4.33,3.2,1.83,3.8,0
+140,Loge,Half Season,2024-Present,About Half,Die-Hard Fan,25-34,2,4,4,5,5,4,4,3,3,4,3,4,4,2,3,1,4,4,4,4,2,4,4,4,4,39.46,4.0,3.4,3.0,3.6,1
+141,Club Level,Full Season,2016-2019,Most Games (75%+),Die-Hard Fan,35-44,3,3,5,4,4,5,4,4,3,3,3,3,2,3,2,3,2,4,3,4,3,3,3,3,4,69.23,3.83,3.2,2.67,3.2,1
+142,Club Level,Mini Pack,2016-2019,Most Games (75%+),Social/Entertainment,35-44,3,4,5,3,5,4,3,3,4,2,3,5,1,4,3,2,3,3,3,3,3,3,5,3,3,70.26,3.83,3.4,2.67,3.4,0
+143,Upper Bowl,Full Season,2016-2019,About Half,Family Outing,25-34,5,4,4,5,4,2,4,4,2,2,3,2,4,3,2,3,2,3,4,3,4,4,4,4,4,32.3,4.33,2.6,2.83,3.8,1
+144,Lower Bowl,Quarter Season,2016-2019,Most Games (75%+),Family Outing,55+,3,4,5,5,4,5,5,3,4,3,3,2,2,1,3,3,2,4,3,5,4,4,4,4,3,57.65,4.33,3.0,2.5,4.0,0
+145,Lower Bowl,Full Season,2020-2023,Most Games (75%+),Social/Entertainment,45-54,5,5,3,4,3,4,5,3,4,3,3,5,3,3,3,2,3,2,3,3,4,2,5,3,3,43.62,4.17,3.6,2.67,3.4,0
+146,Lower Bowl,Mini Pack,2016-2019,Every Game,Die-Hard Fan,45-54,4,3,5,4,4,3,4,3,4,2,4,3,3,2,3,2,2,4,3,4,5,4,3,3,4,42.56,4.0,3.2,2.67,3.8,1
+147,Lower Bowl,Full Season,2016-2019,Occasional (<50%),Corporate/Business,45-54,5,4,4,5,4,3,3,4,3,4,4,3,1,2,4,3,3,4,3,4,3,3,4,4,5,37.62,4.17,3.6,2.83,3.4,1
+148,Suite,Half Season,2016-2019,About Half,Family Outing,35-44,4,4,5,5,4,4,4,4,5,3,4,4,2,2,4,2,1,4,5,5,3,3,5,3,3,100.97,4.33,4.0,2.5,4.2,0
+149,Suite,Full Season,2016-2019,Most Games (75%+),Social/Entertainment,45-54,4,5,5,5,4,3,5,5,4,4,5,3,3,4,3,2,3,2,5,4,3,3,4,4,4,68.46,4.67,4.2,2.83,3.8,1
+150,Lower Bowl,Full Season,Original 2011,About Half,Family Outing,55+,4,5,4,5,5,3,5,4,2,3,4,4,2,2,2,2,2,3,4,4,2,4,3,3,3,47.4,4.67,3.4,2.17,3.4,0
+151,Upper Bowl,Half Season,2020-2023,Most Games (75%+),Die-Hard Fan,25-34,4,4,5,5,3,4,4,3,4,3,2,2,3,2,3,1,3,5,4,5,4,3,4,4,2,34.06,4.17,2.8,2.83,4.0,0
+152,Loge,Quarter Season,2016-2019,Occasional (<50%),Die-Hard Fan,45-54,4,5,4,5,4,3,5,3,3,2,2,4,4,3,3,3,2,3,2,5,5,4,5,4,3,54.24,4.5,2.8,3.0,4.2,0
+153,Club Level,Half Season,2020-2023,Most Games (75%+),Corporate/Business,35-44,2,5,5,5,5,3,5,4,4,4,3,2,3,3,3,2,3,3,3,4,2,4,5,3,4,82.77,4.5,3.4,2.83,3.6,1
+154,Lower Bowl,Half Season,2020-2023,About Half,Family Outing,35-44,5,4,4,5,5,3,5,4,2,3,2,4,4,3,3,3,3,3,5,3,2,5,4,3,5,44.68,4.67,3.0,3.17,3.8,1
+155,Loge,Mini Pack,2024-Present,Most Games (75%+),Family Outing,45-54,5,5,4,4,3,4,4,3,4,3,3,3,3,2,4,2,4,5,5,5,3,4,4,4,1,65.71,4.17,3.2,3.33,4.2,0
+156,Loge,Half Season,2012-2015,About Half,Social/Entertainment,45-54,4,5,4,5,5,4,5,4,4,3,3,4,4,2,4,2,3,4,3,4,3,4,2,4,5,50.15,4.67,3.6,3.17,3.2,1
+157,Suite,Mini Pack,2020-2023,Most Games (75%+),Social/Entertainment,25-34,5,4,5,5,2,5,3,4,4,3,4,2,3,3,3,3,2,3,5,5,4,5,3,4,4,98.05,4.0,3.4,2.83,4.4,1
+158,Lower Bowl,Half Season,Original 2011,About Half,Social/Entertainment,35-44,5,4,4,5,5,3,4,3,2,3,4,2,3,2,3,1,3,3,4,3,5,4,4,4,3,46.27,4.5,2.8,2.5,4.0,0
+159,Club Level,Full Season,2016-2019,Most Games (75%+),Die-Hard Fan,35-44,5,4,4,5,4,4,5,4,4,4,4,3,2,2,3,2,3,3,4,4,4,2,4,3,3,71.01,4.5,3.8,2.5,3.6,0
+160,Upper Bowl,Full Season,2020-2023,About Half,Corporate/Business,35-44,4,5,5,5,5,5,4,4,5,3,3,3,2,3,3,3,3,3,5,4,4,4,4,4,4,42.97,4.67,3.6,2.83,4.2,1
+161,Loge,Full Season,2012-2015,Most Games (75%+),Die-Hard Fan,25-34,4,5,2,5,5,4,5,5,2,3,4,3,1,2,3,3,2,1,3,5,3,4,3,4,4,59.8,4.33,3.4,2.0,3.6,1
+162,Suite,Mini Pack,2020-2023,About Half,Die-Hard Fan,18-24,4,4,5,4,4,3,3,4,4,1,3,2,3,1,2,1,2,3,5,3,3,2,5,3,5,72.69,4.0,2.8,2.0,3.6,1
+163,Club Level,Full Season,2024-Present,Every Game,Family Outing,55+,4,5,5,5,5,3,4,4,3,3,4,4,2,3,5,2,2,2,4,4,3,4,3,2,4,62.66,4.67,3.6,2.67,3.6,1
+164,Lower Bowl,Quarter Season,2012-2015,Occasional (<50%),Die-Hard Fan,35-44,5,4,5,5,4,5,5,4,2,3,4,4,2,1,3,3,2,3,4,5,4,4,4,4,3,30.12,4.67,3.4,2.33,4.2,0
+165,Suite,Full Season,2020-2023,Occasional (<50%),Social/Entertainment,25-34,5,4,5,5,5,5,3,4,5,3,5,3,5,4,4,3,3,4,5,5,5,3,3,4,4,105.17,4.5,4.0,3.83,4.2,1
+166,Lower Bowl,Mini Pack,2024-Present,Occasional (<50%),Die-Hard Fan,45-54,4,5,4,4,5,4,4,3,4,4,4,3,2,2,3,2,4,2,3,5,3,4,3,3,3,24.03,4.33,3.6,2.5,3.6,0
+167,Lower Bowl,Mini Pack,2020-2023,About Half,Die-Hard Fan,25-34,3,5,4,4,3,2,4,3,4,2,3,3,3,2,2,2,2,2,3,4,4,2,2,3,3,52.52,3.83,3.0,2.17,3.0,0
+168,Lower Bowl,Half Season,2016-2019,Most Games (75%+),Die-Hard Fan,25-34,5,4,5,5,4,4,4,2,4,5,4,3,2,3,4,2,2,2,4,5,3,5,4,4,5,43.07,4.5,3.6,2.5,4.2,1
+169,Loge,Half Season,2020-2023,Every Game,Social/Entertainment,18-24,4,5,4,3,3,5,4,4,3,3,3,2,3,2,4,2,3,3,2,4,4,3,3,3,5,60.68,3.83,3.0,2.83,3.2,1
+170,Lower Bowl,Full Season,2016-2019,Every Game,Social/Entertainment,45-54,4,4,3,5,4,4,5,3,4,3,2,4,2,3,4,4,3,4,4,3,4,4,5,3,4,49.72,4.17,3.2,3.33,4.0,1
+171,Upper Bowl,Full Season,Original 2011,Most Games (75%+),Social/Entertainment,25-34,3,3,4,4,4,4,4,3,3,3,4,1,3,4,4,2,2,4,5,5,4,4,4,4,5,53.2,3.67,2.8,3.17,4.4,1
+172,Upper Bowl,Half Season,2016-2019,Most Games (75%+),Corporate/Business,18-24,5,4,3,5,5,3,4,2,4,3,1,2,2,2,2,2,3,2,4,4,3,3,4,4,3,33.84,4.33,2.4,2.17,3.6,0
+173,Lower Bowl,Quarter Season,Original 2011,Most Games (75%+),Die-Hard Fan,45-54,3,5,4,4,5,3,5,4,2,2,4,1,2,1,2,2,1,2,4,3,4,3,4,3,3,30.71,4.33,2.6,1.67,3.6,0
+174,Club Level,Quarter Season,2020-2023,Occasional (<50%),Corporate/Business,45-54,4,5,5,5,4,5,4,3,3,1,3,3,2,3,3,1,2,4,4,3,4,3,4,4,3,61.58,4.5,2.6,2.5,3.6,0
+175,Loge,Full Season,2020-2023,Every Game,Social/Entertainment,25-34,5,4,5,4,3,2,5,5,3,3,4,4,3,4,3,1,3,3,3,4,4,4,3,5,4,46.03,4.33,3.8,2.83,3.6,1
+176,Lower Bowl,Half Season,2012-2015,Every Game,Social/Entertainment,35-44,5,5,5,5,4,3,5,4,2,2,2,4,2,2,2,2,1,4,3,4,4,5,4,4,3,19.04,4.83,2.8,2.17,4.0,0
+177,Suite,Quarter Season,2024-Present,Occasional (<50%),Corporate/Business,45-54,5,5,5,5,3,4,5,4,4,3,4,4,3,2,4,3,3,4,3,5,4,3,3,4,2,95.13,4.67,3.8,3.17,3.6,0
+178,Lower Bowl,Full Season,2016-2019,Every Game,Corporate/Business,25-34,5,4,5,3,4,4,5,3,3,2,5,4,3,2,2,2,4,4,4,4,3,3,4,4,3,33.67,4.33,3.4,2.83,3.6,0
+179,Loge,Full Season,2020-2023,Every Game,Die-Hard Fan,18-24,4,4,5,4,5,4,4,4,4,3,2,3,2,1,4,1,2,3,3,4,5,3,4,4,3,37.05,4.33,3.2,2.17,3.8,0
+180,Upper Bowl,Full Season,2024-Present,Occasional (<50%),Family Outing,18-24,4,5,4,5,5,4,3,4,4,2,3,4,3,2,4,2,4,3,5,5,3,3,5,4,4,36.4,4.33,3.4,3.0,4.2,1
+181,Club Level,Full Season,2024-Present,Most Games (75%+),Corporate/Business,55+,4,4,3,5,5,4,5,5,3,3,4,2,3,4,3,2,5,5,3,4,3,4,4,4,3,43.73,4.33,3.4,3.67,3.6,0
+182,Club Level,Quarter Season,2024-Present,About Half,Die-Hard Fan,35-44,5,5,4,5,4,4,5,4,3,2,4,5,2,2,3,2,1,3,4,5,3,5,3,3,3,82.05,4.67,3.6,2.17,4.0,0
+183,Upper Bowl,Half Season,2012-2015,Every Game,Die-Hard Fan,35-44,4,2,5,4,3,3,4,3,4,3,3,4,2,3,3,1,2,4,3,5,3,5,5,3,4,29.1,3.67,3.4,2.5,4.2,1
+184,Lower Bowl,Full Season,2016-2019,About Half,Family Outing,25-34,4,5,5,5,5,3,4,4,4,3,2,2,2,2,3,2,2,3,4,3,3,5,3,3,5,51.22,4.67,3.0,2.33,3.6,1
+185,Loge,Full Season,2024-Present,Occasional (<50%),Social/Entertainment,55+,5,5,4,4,3,3,5,3,4,3,4,2,3,2,3,2,3,4,3,5,3,5,5,4,3,44.29,4.33,3.2,2.83,4.2,0
+186,Lower Bowl,Half Season,2016-2019,About Half,Die-Hard Fan,18-24,5,3,2,5,4,5,3,3,3,2,4,4,1,1,3,2,1,2,4,3,5,4,3,3,4,47.92,3.67,3.2,1.67,3.8,1
+187,Upper Bowl,Quarter Season,2016-2019,Occasional (<50%),Social/Entertainment,55+,5,3,4,5,3,2,5,4,2,4,4,5,3,3,4,2,4,4,3,3,4,5,4,3,5,44.0,4.17,3.8,3.33,3.8,1
+188,Club Level,Mini Pack,2016-2019,Most Games (75%+),Social/Entertainment,45-54,5,4,4,4,5,3,5,4,4,4,2,5,2,1,2,2,3,2,4,3,3,4,4,4,5,63.75,4.5,3.8,2.0,3.6,1
+189,Loge,Quarter Season,2020-2023,Every Game,Family Outing,18-24,2,5,5,5,5,4,5,2,5,3,5,3,2,1,3,2,4,3,3,5,4,5,3,3,4,56.46,4.5,3.6,2.5,4.0,1
+190,Suite,Half Season,2012-2015,About Half,Corporate/Business,45-54,4,3,5,4,4,2,5,3,4,4,5,3,2,3,3,3,2,3,4,4,3,3,5,4,5,67.81,4.17,3.8,2.67,3.8,1
+191,Lower Bowl,Half Season,2012-2015,Most Games (75%+),Die-Hard Fan,18-24,4,5,4,4,4,3,5,3,3,3,4,3,3,2,3,1,1,3,3,4,4,5,3,3,3,47.18,4.33,3.2,2.17,3.8,0
+192,Upper Bowl,Quarter Season,2012-2015,Every Game,Die-Hard Fan,55+,3,4,4,5,3,3,5,4,2,3,5,2,2,2,1,2,2,2,4,4,2,4,3,3,3,34.35,4.0,3.2,1.83,3.4,0
+193,Club Level,Mini Pack,2012-2015,Every Game,Corporate/Business,35-44,4,4,5,5,4,4,3,3,4,3,3,3,4,2,3,2,3,4,4,5,3,4,2,3,4,64.71,4.17,3.2,3.0,3.6,1
+194,Loge,Full Season,Original 2011,Occasional (<50%),Die-Hard Fan,55+,5,4,4,4,5,2,4,3,4,3,4,4,1,2,2,1,2,4,3,3,4,3,4,3,2,55.56,4.33,3.6,2.0,3.4,0
+195,Club Level,Full Season,2012-2015,Every Game,Social/Entertainment,35-44,5,3,5,5,5,3,4,4,4,2,4,3,2,4,5,3,2,3,4,5,4,3,5,3,4,46.21,4.5,3.4,3.17,4.2,1
+196,Upper Bowl,Full Season,2016-2019,About Half,Family Outing,25-34,5,3,4,4,4,5,5,3,4,3,3,4,2,2,2,3,4,3,5,3,3,5,5,4,3,28.28,4.17,3.4,2.67,4.2,0
+197,Lower Bowl,Full Season,2020-2023,Most Games (75%+),Die-Hard Fan,35-44,3,5,4,5,4,3,4,3,2,2,3,2,4,2,3,2,1,2,4,4,3,3,3,3,3,46.51,4.17,2.4,2.33,3.4,0
+198,Lower Bowl,Full Season,2012-2015,Every Game,Die-Hard Fan,45-54,5,4,5,4,3,4,5,2,5,4,3,3,1,2,2,2,1,3,4,4,4,4,3,3,4,49.11,4.33,3.4,1.83,3.8,1
+199,Lower Bowl,Quarter Season,Original 2011,Most Games (75%+),Corporate/Business,35-44,2,5,5,4,4,2,4,3,4,3,4,3,2,2,3,2,2,3,4,4,4,4,4,3,4,44.62,4.0,3.4,2.33,4.0,1
+200,Upper Bowl,Mini Pack,2020-2023,Most Games (75%+),Social/Entertainment,35-44,4,3,5,5,4,3,4,3,3,3,3,4,3,2,1,1,4,3,3,5,4,3,4,4,3,28.64,4.17,3.2,2.33,3.8,0
+201,Club Level,Half Season,2012-2015,Most Games (75%+),Corporate/Business,18-24,4,4,5,5,4,3,5,4,3,4,5,4,2,3,3,2,2,4,3,4,4,3,4,3,5,69.35,4.5,4.0,2.67,3.6,1
+202,Loge,Full Season,2016-2019,About Half,Social/Entertainment,25-34,5,4,4,4,4,4,3,2,4,4,3,3,3,3,3,2,4,3,4,3,5,3,4,3,4,42.05,4.0,3.2,3.0,3.8,1
+203,Lower Bowl,Quarter Season,2016-2019,Occasional (<50%),Social/Entertainment,35-44,5,5,5,4,5,4,4,1,4,3,2,2,1,3,3,1,3,2,3,4,3,2,3,3,4,45.02,4.67,2.4,2.17,3.0,1
+204,Club Level,Full Season,2012-2015,Most Games (75%+),Family Outing,35-44,3,4,5,5,5,3,5,3,4,3,5,3,1,3,1,2,2,3,3,5,3,4,5,4,4,65.57,4.5,3.6,2.0,4.0,1
+205,Upper Bowl,Half Season,2020-2023,About Half,Corporate/Business,35-44,5,4,4,4,3,3,3,4,5,2,3,3,3,1,3,3,3,3,3,4,4,3,3,2,4,33.17,3.83,3.4,2.67,3.4,1
+206,Loge,Half Season,Original 2011,Most Games (75%+),Social/Entertainment,45-54,5,4,4,5,4,2,5,4,5,3,4,3,3,2,4,3,1,3,4,3,3,3,4,3,5,35.21,4.5,3.8,2.67,3.4,1
+207,Lower Bowl,Quarter Season,2016-2019,Most Games (75%+),Die-Hard Fan,18-24,5,4,3,3,5,4,4,5,4,3,5,3,3,1,4,1,3,4,4,2,3,3,5,4,4,41.83,4.0,4.0,2.67,3.4,1
+208,Lower Bowl,Half Season,2020-2023,Occasional (<50%),Family Outing,25-34,4,3,4,5,4,3,4,3,4,2,3,4,2,3,4,2,3,3,4,5,4,5,4,5,4,34.19,4.0,3.2,2.83,4.4,1
+209,Club Level,Full Season,2024-Present,Most Games (75%+),Die-Hard Fan,18-24,4,3,4,5,3,4,5,4,4,4,3,3,1,3,3,1,3,4,3,5,4,3,4,3,2,61.82,4.0,3.6,2.5,3.8,0
+210,Upper Bowl,Quarter Season,2016-2019,Most Games (75%+),Social/Entertainment,55+,4,5,4,5,3,5,4,4,4,2,4,3,4,3,2,3,3,2,4,4,2,3,3,3,4,32.55,4.17,3.4,2.83,3.2,1
+211,Loge,Full Season,Original 2011,Occasional (<50%),Family Outing,25-34,4,4,4,4,3,4,5,3,3,2,3,2,1,2,2,1,2,3,4,3,4,5,3,3,3,51.18,4.0,2.6,1.83,3.8,0
+212,Suite,Half Season,2024-Present,About Half,Social/Entertainment,55+,4,5,5,4,5,3,3,3,3,2,4,5,3,2,4,1,3,4,5,4,4,5,4,3,5,60.93,4.33,3.4,2.83,4.4,1
+213,Club Level,Full Season,Original 2011,Most Games (75%+),Die-Hard Fan,35-44,4,3,5,4,4,3,5,4,4,4,4,3,2,2,1,1,2,2,4,4,3,5,3,3,4,67.78,4.17,3.8,1.67,3.8,1
+214,Upper Bowl,Quarter Season,2020-2023,Most Games (75%+),Die-Hard Fan,45-54,3,4,3,3,5,3,4,3,4,3,3,2,3,4,3,1,3,4,4,5,3,3,3,4,3,36.38,3.67,3.0,3.0,3.6,0
+215,Lower Bowl,Half Season,2012-2015,Occasional (<50%),Social/Entertainment,18-24,5,3,4,5,5,3,5,4,4,2,4,3,3,4,4,2,1,4,3,5,3,4,5,4,4,40.27,4.5,3.4,3.0,4.0,1
+216,Upper Bowl,Quarter Season,2024-Present,About Half,Family Outing,35-44,5,4,5,5,3,4,4,2,2,3,4,3,3,2,2,2,3,2,4,4,4,3,3,3,3,28.18,4.33,2.8,2.33,3.6,0
+217,Suite,Full Season,2016-2019,Occasional (<50%),Die-Hard Fan,25-34,5,4,5,4,3,4,5,5,5,3,5,4,1,2,2,2,1,3,4,4,5,3,3,4,3,81.27,4.33,4.4,1.83,3.8,0
+218,Lower Bowl,Half Season,2016-2019,Most Games (75%+),Die-Hard Fan,18-24,4,5,4,5,5,3,5,4,3,2,4,2,2,4,3,1,3,4,4,4,5,4,3,4,4,43.4,4.67,3.0,2.83,4.0,1
+219,Loge,Quarter Season,2020-2023,Most Games (75%+),Die-Hard Fan,55+,5,3,5,5,5,4,3,4,2,3,4,3,2,2,2,1,3,4,4,4,5,4,4,4,3,45.67,4.33,3.2,2.33,4.2,0
+220,Upper Bowl,Mini Pack,2016-2019,About Half,Die-Hard Fan,18-24,3,4,4,3,4,4,4,3,2,2,3,3,2,2,1,2,1,2,4,4,3,3,3,3,2,32.13,3.67,2.6,1.67,3.4,0
+221,Lower Bowl,Quarter Season,2020-2023,Most Games (75%+),Die-Hard Fan,25-34,4,5,5,5,5,5,4,3,3,3,4,2,1,1,3,2,2,3,4,3,3,4,5,4,5,53.08,4.67,3.0,2.0,3.8,1
+222,Upper Bowl,Full Season,2012-2015,Occasional (<50%),Social/Entertainment,25-34,4,4,3,5,4,5,5,4,3,3,4,3,3,2,1,2,3,4,4,4,3,4,2,4,4,47.95,4.17,3.4,2.5,3.4,1
+223,Lower Bowl,Half Season,2020-2023,Occasional (<50%),Die-Hard Fan,25-34,3,5,4,4,3,3,5,3,3,4,2,3,1,3,3,2,3,2,3,5,4,3,4,3,3,51.53,4.0,3.0,2.33,3.8,0
+224,Lower Bowl,Quarter Season,2020-2023,Most Games (75%+),Family Outing,25-34,5,5,3,5,5,4,4,2,2,2,3,2,2,2,3,1,3,4,3,4,5,3,4,3,4,43.37,4.5,2.2,2.5,3.8,1
+225,Club Level,Mini Pack,2020-2023,Most Games (75%+),Social/Entertainment,18-24,5,4,5,4,5,4,5,4,4,3,4,3,3,3,3,2,2,2,4,3,3,4,3,3,3,69.74,4.67,3.6,2.5,3.4,0
+226,Loge,Full Season,2016-2019,Most Games (75%+),Social/Entertainment,35-44,4,4,5,5,5,4,5,3,4,2,3,3,1,3,2,2,1,2,4,5,4,5,5,4,3,52.04,4.67,3.0,1.83,4.6,0
+227,Club Level,Quarter Season,Original 2011,Every Game,Corporate/Business,35-44,5,5,5,5,3,3,5,4,4,4,3,4,4,3,2,3,3,3,3,5,4,4,3,4,5,60.93,4.67,3.8,3.0,3.8,1
+228,Upper Bowl,Quarter Season,2024-Present,Occasional (<50%),Social/Entertainment,25-34,2,4,4,5,4,4,5,3,4,3,4,3,3,3,3,2,3,3,3,3,4,5,3,4,3,35.23,4.0,3.4,2.83,3.6,0
+229,Club Level,Full Season,2016-2019,Every Game,Die-Hard Fan,55+,5,4,5,5,5,4,3,3,3,2,3,3,1,1,3,1,1,3,4,5,4,4,4,4,5,49.65,4.5,2.8,1.67,4.2,1
+230,Club Level,Half Season,2012-2015,About Half,Die-Hard Fan,35-44,5,3,5,5,5,2,5,4,4,5,5,3,2,1,2,2,2,4,4,4,1,5,4,4,4,67.0,4.67,4.2,2.17,3.6,1
+231,Upper Bowl,Half Season,2024-Present,Most Games (75%+),Die-Hard Fan,25-34,4,4,4,4,5,4,5,4,2,3,4,3,3,2,3,1,2,2,4,5,3,3,2,2,4,22.24,4.33,3.2,2.17,3.4,1
+232,Loge,Full Season,2012-2015,About Half,Die-Hard Fan,18-24,4,5,5,5,5,3,4,4,4,3,5,2,3,2,2,2,2,2,4,4,2,3,5,4,3,46.5,4.67,3.6,2.17,3.6,0
+233,Upper Bowl,Mini Pack,2020-2023,About Half,Social/Entertainment,25-34,5,4,5,4,4,4,4,2,4,3,3,4,2,3,4,1,2,4,5,4,4,5,3,4,3,31.39,4.33,3.2,2.67,4.2,0
+234,Loge,Mini Pack,2020-2023,Every Game,Social/Entertainment,45-54,4,4,3,5,5,4,5,4,3,4,3,5,1,4,3,2,3,5,4,4,4,3,5,4,4,45.81,4.33,3.8,3.0,4.0,1
+235,Upper Bowl,Full Season,2024-Present,Every Game,Die-Hard Fan,18-24,5,5,4,5,4,4,4,4,3,2,5,3,1,3,3,2,3,4,4,5,4,4,3,3,4,36.51,4.5,3.4,2.67,4.0,1
+236,Upper Bowl,Full Season,Original 2011,Most Games (75%+),Corporate/Business,45-54,3,3,4,5,4,5,5,2,3,1,3,2,2,2,3,1,3,4,4,4,4,3,3,3,3,27.71,4.0,2.2,2.5,3.6,0
+237,Club Level,Mini Pack,Original 2011,About Half,Social/Entertainment,35-44,5,4,3,4,4,4,5,5,4,3,4,4,3,1,2,1,3,4,5,3,4,3,5,3,5,76.33,4.17,4.0,2.33,4.0,1
+238,Lower Bowl,Half Season,2012-2015,Every Game,Social/Entertainment,35-44,4,4,4,4,5,4,3,4,4,3,3,3,4,2,4,2,1,4,5,4,4,3,4,4,3,32.0,4.0,3.4,2.83,4.0,0
+239,Upper Bowl,Half Season,2024-Present,About Half,Corporate/Business,35-44,3,4,4,4,3,4,4,4,2,2,4,3,5,5,3,3,3,2,3,4,4,5,4,4,4,35.57,3.67,3.0,3.5,4.0,1
+240,Upper Bowl,Half Season,2016-2019,Every Game,Family Outing,35-44,4,5,5,5,5,5,5,3,4,2,3,3,3,3,3,2,4,3,2,4,4,4,4,4,4,34.71,4.83,3.0,3.0,3.6,1
+241,Upper Bowl,Full Season,Original 2011,Occasional (<50%),Corporate/Business,25-34,5,4,4,5,4,4,4,3,4,3,3,2,2,2,4,2,3,3,4,3,4,4,3,4,3,32.88,4.33,3.0,2.67,3.6,0
+242,Loge,Mini Pack,2024-Present,Most Games (75%+),Die-Hard Fan,55+,3,5,4,5,5,5,4,2,5,3,5,3,2,2,3,2,2,3,4,5,5,3,4,3,3,40.34,4.33,3.6,2.33,4.2,0
+243,Lower Bowl,Mini Pack,2020-2023,Most Games (75%+),Corporate/Business,55+,4,5,5,5,5,4,4,3,4,3,4,2,4,3,3,2,3,3,3,5,5,4,4,4,3,45.54,4.67,3.2,3.0,4.2,0
+244,Club Level,Half Season,2020-2023,Occasional (<50%),Die-Hard Fan,45-54,4,4,5,4,3,5,4,3,2,4,4,5,3,3,3,3,3,3,5,5,4,4,5,3,5,69.9,4.0,3.6,3.0,4.6,1
+245,Loge,Mini Pack,2020-2023,About Half,Die-Hard Fan,45-54,3,3,3,4,5,3,5,5,2,3,4,4,2,2,3,2,2,3,5,5,5,5,3,3,3,46.84,3.83,3.6,2.33,4.6,0
+246,Lower Bowl,Half Season,2016-2019,Most Games (75%+),Family Outing,35-44,4,5,4,4,3,3,4,2,3,3,3,4,3,3,4,3,2,3,4,4,4,3,4,4,3,37.98,4.0,3.0,3.0,3.8,0
+247,Loge,Full Season,2016-2019,About Half,Corporate/Business,35-44,4,4,5,5,3,5,5,4,3,3,4,4,3,4,3,4,2,3,5,4,5,4,4,3,3,58.23,4.33,3.6,3.17,4.4,0
+248,Upper Bowl,Half Season,2016-2019,About Half,Corporate/Business,35-44,3,4,5,5,3,3,5,4,2,2,4,3,3,4,2,3,3,3,4,3,3,4,4,4,3,44.79,4.17,3.0,3.0,3.6,0
+249,Upper Bowl,Full Season,Original 2011,Every Game,Corporate/Business,18-24,4,4,5,4,4,3,4,4,4,4,3,3,3,2,4,5,3,3,3,5,4,4,4,4,4,39.02,4.17,3.6,3.33,4.0,1
+250,Suite,Full Season,2012-2015,About Half,Social/Entertainment,25-34,5,5,4,5,4,3,5,4,4,1,4,4,3,4,3,2,2,3,3,5,4,3,4,4,4,87.32,4.67,3.4,2.83,3.8,1
+251,Upper Bowl,Full Season,2020-2023,Every Game,Corporate/Business,25-34,4,5,4,4,3,3,4,3,5,3,5,4,4,3,3,3,3,2,4,5,3,4,3,3,3,27.89,4.0,4.0,3.0,3.8,0
+252,Loge,Full Season,2024-Present,Every Game,Die-Hard Fan,45-54,5,5,3,5,5,4,5,5,3,3,4,2,4,2,4,1,3,3,4,4,4,1,4,4,3,58.24,4.67,3.4,2.83,3.4,0
+253,Lower Bowl,Half Season,2016-2019,About Half,Corporate/Business,45-54,5,5,5,5,5,4,5,3,3,2,4,3,2,2,2,2,2,3,4,3,4,3,4,4,3,45.65,5.0,3.0,2.17,3.6,0
+254,Suite,Full Season,2016-2019,About Half,Die-Hard Fan,55+,5,4,5,4,5,4,4,3,4,3,5,4,3,2,3,1,2,3,3,5,3,2,3,2,3,96.12,4.5,3.8,2.33,3.2,0
+255,Lower Bowl,Quarter Season,Original 2011,Occasional (<50%),Corporate/Business,18-24,4,5,4,4,5,5,3,5,3,4,3,4,3,2,3,3,3,4,4,4,3,3,4,4,3,36.92,4.17,3.8,3.0,3.6,0
+256,Upper Bowl,Half Season,2020-2023,About Half,Social/Entertainment,55+,4,5,5,5,4,4,5,4,4,3,2,2,2,3,4,2,2,2,4,4,4,4,3,3,3,22.59,4.67,3.0,2.5,3.8,0
+257,Loge,Quarter Season,2024-Present,Most Games (75%+),Family Outing,35-44,5,4,4,4,2,5,3,3,4,5,2,3,3,1,2,3,3,4,2,5,4,3,4,3,4,47.84,3.67,3.4,2.67,3.6,1
+258,Loge,Full Season,2012-2015,Occasional (<50%),Die-Hard Fan,35-44,5,4,5,2,4,4,5,4,2,2,2,3,3,3,2,3,1,2,4,4,3,5,3,4,3,48.26,4.17,2.6,2.33,3.8,0
+259,Upper Bowl,Full Season,2020-2023,Most Games (75%+),Die-Hard Fan,35-44,5,4,5,5,4,3,4,3,3,3,5,3,1,1,3,3,1,3,5,4,4,2,5,4,3,29.95,4.5,3.4,2.0,4.0,0
+260,Lower Bowl,Full Season,2016-2019,Every Game,Family Outing,55+,5,5,4,5,2,5,4,2,3,3,3,2,2,3,3,2,1,4,5,5,4,4,4,4,3,51.57,4.17,2.6,2.5,4.4,0
+261,Lower Bowl,Quarter Season,2016-2019,Occasional (<50%),Family Outing,35-44,4,3,5,5,3,2,5,5,3,3,2,3,2,2,2,3,2,4,3,5,2,5,3,4,4,38.25,4.17,3.2,2.5,3.6,1
+262,Lower Bowl,Mini Pack,2024-Present,Every Game,Family Outing,35-44,5,3,4,4,5,3,4,3,2,5,3,4,2,2,2,2,3,3,5,3,4,4,4,4,3,40.78,4.17,3.4,2.33,4.0,0
+263,Upper Bowl,Half Season,2024-Present,Every Game,Corporate/Business,55+,4,4,4,5,4,4,3,4,2,3,3,3,3,3,3,2,3,3,3,4,5,4,4,4,3,26.01,4.0,3.0,2.83,4.0,0
+264,Club Level,Quarter Season,Original 2011,About Half,Family Outing,18-24,4,5,5,4,5,4,5,3,4,4,5,3,2,3,3,1,4,3,4,4,4,5,3,5,3,56.53,4.67,3.8,2.67,4.0,0
+265,Club Level,Half Season,2020-2023,Most Games (75%+),Social/Entertainment,55+,5,5,4,5,5,2,5,3,2,3,5,4,4,1,3,2,4,4,4,4,3,4,4,4,5,51.72,4.83,3.4,3.0,3.8,1
+266,Upper Bowl,Full Season,2016-2019,Most Games (75%+),Die-Hard Fan,18-24,5,4,4,5,3,4,4,3,4,2,4,3,3,2,1,2,3,3,3,4,4,3,3,3,2,28.08,4.17,3.2,2.33,3.4,0
+267,Loge,Half Season,Original 2011,About Half,Corporate/Business,45-54,4,4,5,3,4,4,4,4,4,4,4,5,3,3,1,3,2,3,4,4,3,4,5,4,3,57.91,4.0,4.2,2.5,4.0,0
+268,Club Level,Quarter Season,2016-2019,Most Games (75%+),Social/Entertainment,55+,5,5,5,5,4,3,5,4,4,2,3,2,3,2,3,4,3,3,4,4,4,4,4,5,3,48.79,4.83,3.0,3.0,4.0,0
+269,Lower Bowl,Full Season,2016-2019,Every Game,Corporate/Business,55+,5,5,5,5,2,3,5,3,4,3,4,5,4,3,1,2,2,4,3,5,2,4,5,4,4,54.33,4.5,3.8,2.67,3.8,1
+270,Upper Bowl,Half Season,2016-2019,About Half,Die-Hard Fan,55+,5,4,5,5,5,5,5,2,2,3,2,3,1,4,3,1,3,2,4,4,3,4,3,3,4,28.7,4.83,2.4,2.33,3.6,1
+271,Upper Bowl,Mini Pack,2024-Present,Occasional (<50%),Die-Hard Fan,45-54,4,5,4,5,4,4,5,3,3,4,1,3,2,3,3,2,1,4,4,5,4,4,5,4,4,42.08,4.5,2.8,2.5,4.4,1
+272,Lower Bowl,Full Season,2024-Present,Most Games (75%+),Die-Hard Fan,25-34,5,4,5,5,4,4,4,3,3,4,3,3,3,2,4,2,3,3,5,3,3,3,3,4,3,56.0,4.5,3.2,2.83,3.4,0
+273,Upper Bowl,Quarter Season,Original 2011,Most Games (75%+),Family Outing,45-54,3,5,4,5,3,4,4,4,3,3,2,3,4,3,3,2,2,2,3,4,4,3,3,3,3,45.67,4.0,3.0,2.67,3.4,0
+274,Upper Bowl,Full Season,2016-2019,Most Games (75%+),Corporate/Business,45-54,4,4,4,4,4,4,4,4,3,2,3,4,4,3,2,3,3,3,4,4,3,3,5,4,3,33.97,4.0,3.2,3.0,3.8,0
+275,Lower Bowl,Mini Pack,2020-2023,Occasional (<50%),Corporate/Business,35-44,5,4,2,5,3,4,4,3,3,5,4,5,5,3,4,3,1,4,2,4,2,5,3,3,3,49.79,3.83,4.0,3.33,3.2,0
+276,Loge,Half Season,2016-2019,Every Game,Corporate/Business,35-44,4,5,5,5,4,2,5,2,5,4,4,3,3,3,3,3,3,4,3,5,3,3,3,3,5,58.84,4.67,3.6,3.17,3.4,1
+277,Lower Bowl,Mini Pack,2016-2019,Every Game,Family Outing,25-34,4,5,5,5,4,4,4,3,3,2,5,2,4,2,3,4,2,3,4,3,4,5,4,4,3,41.16,4.5,3.0,3.0,4.0,0
+278,Upper Bowl,Mini Pack,Original 2011,Every Game,Corporate/Business,55+,4,4,4,5,3,3,5,3,3,3,3,2,2,2,3,2,2,3,4,4,5,4,4,3,3,27.84,4.17,2.8,2.33,4.2,0
+279,Suite,Full Season,2020-2023,Every Game,Family Outing,45-54,4,5,2,5,5,4,4,2,4,2,5,5,1,3,3,3,4,5,4,4,3,2,3,4,5,43.54,4.17,3.6,3.17,3.2,1
+280,Upper Bowl,Half Season,Original 2011,About Half,Social/Entertainment,55+,5,4,4,4,5,3,5,3,4,3,3,3,2,3,4,1,3,3,2,3,4,4,4,3,5,33.15,4.5,3.2,2.67,3.4,1
+281,Club Level,Half Season,2016-2019,Occasional (<50%),Social/Entertainment,25-34,5,4,5,4,4,3,4,2,4,2,3,3,2,3,2,2,2,3,4,3,4,4,4,3,5,67.58,4.33,2.8,2.33,3.8,1
+282,Upper Bowl,Quarter Season,2016-2019,About Half,Social/Entertainment,55+,5,3,4,4,4,3,2,2,3,3,3,2,3,2,2,2,2,3,4,4,3,3,4,3,5,38.03,3.67,2.6,2.33,3.6,1
+283,Lower Bowl,Quarter Season,2020-2023,Occasional (<50%),Corporate/Business,25-34,4,5,5,5,3,4,4,4,4,2,4,3,2,3,2,1,4,3,3,3,5,4,4,4,4,49.66,4.33,3.4,2.5,3.8,1
+284,Upper Bowl,Mini Pack,2020-2023,Occasional (<50%),Die-Hard Fan,45-54,4,3,4,3,4,3,5,3,3,4,4,3,3,3,3,3,4,4,2,4,4,2,4,4,3,43.31,3.83,3.4,3.33,3.2,0
+285,Club Level,Half Season,Original 2011,Every Game,Corporate/Business,45-54,5,4,4,5,4,4,4,4,3,2,4,3,2,1,3,2,3,3,3,2,4,4,3,3,4,74.18,4.33,3.2,2.33,3.2,1
+286,Loge,Full Season,Original 2011,About Half,Social/Entertainment,18-24,4,5,5,5,5,3,4,2,4,4,2,4,2,3,4,1,2,4,3,4,2,3,4,3,3,42.88,4.67,3.2,2.67,3.2,0
+287,Lower Bowl,Quarter Season,2012-2015,Every Game,Family Outing,25-34,3,5,4,4,5,3,5,2,4,3,3,2,3,3,3,3,3,1,5,5,2,4,3,3,4,47.45,4.33,2.8,2.67,3.8,1
+288,Lower Bowl,Full Season,Original 2011,Every Game,Social/Entertainment,35-44,4,3,5,5,5,3,4,3,3,3,3,2,2,1,1,1,1,4,3,5,2,3,3,3,3,42.79,4.33,2.8,1.67,3.2,0
+289,Loge,Mini Pack,2016-2019,Occasional (<50%),Social/Entertainment,55+,4,4,5,4,5,3,4,3,3,3,3,5,2,3,3,2,3,2,4,2,2,4,3,2,3,45.15,4.33,3.4,2.5,3.0,0
+290,Suite,Quarter Season,2016-2019,Most Games (75%+),Social/Entertainment,35-44,4,3,5,4,5,3,5,4,4,3,3,2,2,3,3,3,1,3,4,4,4,4,4,4,5,93.71,4.33,3.2,2.5,4.0,1
+291,Lower Bowl,Half Season,2012-2015,Most Games (75%+),Family Outing,25-34,5,3,4,5,5,3,5,3,2,2,3,4,2,3,3,1,3,4,3,4,3,4,4,3,4,57.25,4.5,2.8,2.67,3.6,1
+292,Upper Bowl,Full Season,2020-2023,Every Game,Family Outing,55+,4,5,4,5,5,4,5,3,3,2,3,3,2,3,3,1,2,4,4,3,4,4,4,4,3,44.19,4.67,2.8,2.5,3.8,0
+293,Loge,Half Season,2020-2023,Every Game,Social/Entertainment,25-34,5,5,5,5,4,4,4,3,4,3,5,2,2,3,4,3,3,2,5,5,4,5,3,4,4,53.72,4.67,3.4,2.83,4.4,1
+294,Lower Bowl,Full Season,2012-2015,Every Game,Social/Entertainment,25-34,4,5,4,5,3,3,5,4,3,5,3,5,2,1,3,2,3,2,3,3,3,3,5,4,3,42.1,4.33,4.0,2.17,3.4,0
+295,Suite,Full Season,2012-2015,Most Games (75%+),Corporate/Business,45-54,4,3,4,4,5,4,5,5,4,3,3,1,3,3,1,2,2,3,4,5,3,3,5,3,3,61.41,4.17,3.2,2.33,4.0,0
+296,Suite,Quarter Season,2012-2015,Every Game,Family Outing,25-34,3,5,4,5,4,2,5,3,4,3,4,4,1,1,2,2,3,4,5,3,4,4,5,3,5,87.75,4.33,3.6,2.17,4.2,1
+297,Lower Bowl,Half Season,2020-2023,Most Games (75%+),Corporate/Business,35-44,4,4,4,5,4,3,4,2,3,3,4,3,4,3,4,2,3,4,4,4,3,5,4,3,3,45.54,4.17,3.0,3.33,4.0,0
+298,Lower Bowl,Full Season,2012-2015,Occasional (<50%),Social/Entertainment,45-54,3,5,5,4,4,4,5,2,2,3,3,3,3,3,3,3,3,2,3,4,4,5,4,4,3,44.78,4.33,2.6,2.83,4.0,0
+299,Upper Bowl,Half Season,2020-2023,Every Game,Die-Hard Fan,35-44,4,2,4,4,4,3,4,3,4,4,4,2,3,2,3,1,2,2,3,4,4,3,4,3,3,38.33,3.67,3.4,2.17,3.6,0
+300,Upper Bowl,Full Season,2012-2015,Most Games (75%+),Corporate/Business,35-44,5,3,5,5,4,5,4,3,3,2,3,3,2,2,4,1,4,4,5,5,5,4,3,3,5,42.13,4.33,2.8,2.83,4.4,1
+301,Club Level,Mini Pack,2020-2023,Every Game,Corporate/Business,45-54,5,5,4,4,4,4,4,4,4,3,4,4,4,3,3,2,2,3,5,4,4,3,4,5,3,79.78,4.33,3.8,2.83,4.0,0
+302,Upper Bowl,Mini Pack,Original 2011,Most Games (75%+),Social/Entertainment,35-44,5,4,5,5,4,4,4,4,4,2,2,3,2,2,3,2,3,4,4,4,3,4,4,4,3,41.23,4.5,3.0,2.67,3.8,0
+303,Loge,Quarter Season,2016-2019,Every Game,Social/Entertainment,25-34,4,5,3,5,4,4,4,3,4,4,4,4,4,1,2,2,3,3,3,4,3,5,4,4,4,56.85,4.17,3.8,2.5,3.8,1
+304,Upper Bowl,Full Season,2020-2023,About Half,Social/Entertainment,55+,5,3,3,4,4,4,4,2,4,2,2,3,4,3,3,2,3,4,3,4,3,4,5,4,3,30.01,3.83,2.6,3.17,3.8,0
+305,Lower Bowl,Full Season,2024-Present,Most Games (75%+),Social/Entertainment,55+,4,5,4,5,4,4,3,3,3,2,4,2,1,2,3,3,2,5,3,4,3,4,3,3,3,42.33,4.17,2.8,2.67,3.4,0
+306,Lower Bowl,Quarter Season,2016-2019,Most Games (75%+),Die-Hard Fan,45-54,5,3,4,4,5,2,5,4,4,2,2,4,1,2,2,1,3,2,4,4,3,3,5,4,2,35.9,4.33,3.2,1.83,3.8,0
+307,Lower Bowl,Full Season,2020-2023,Every Game,Social/Entertainment,25-34,4,5,5,5,4,4,5,4,3,4,3,3,3,2,3,3,4,3,3,3,3,3,3,4,4,46.67,4.67,3.4,3.0,3.0,1
+308,Lower Bowl,Mini Pack,2020-2023,About Half,Corporate/Business,25-34,5,4,5,4,5,3,3,3,4,3,5,3,3,4,3,3,3,4,3,4,3,3,4,4,3,44.03,4.33,3.6,3.33,3.4,0
+309,Lower Bowl,Full Season,Original 2011,Most Games (75%+),Die-Hard Fan,35-44,5,5,5,4,5,5,4,4,4,3,4,3,2,3,2,2,3,2,4,4,4,4,3,3,4,53.07,4.67,3.6,2.33,3.8,1
+310,Club Level,Full Season,2024-Present,Occasional (<50%),Die-Hard Fan,25-34,5,4,5,5,5,4,4,5,4,3,4,3,3,2,3,2,3,5,3,5,3,4,2,4,3,77.67,4.67,3.8,3.0,3.4,0
+311,Lower Bowl,Full Season,2020-2023,Most Games (75%+),Die-Hard Fan,45-54,4,4,4,4,4,3,4,3,4,3,2,3,1,1,3,2,2,4,4,5,4,4,4,4,4,50.35,4.0,3.0,2.17,4.2,1
+312,Club Level,Half Season,2016-2019,Most Games (75%+),Die-Hard Fan,25-34,4,5,4,5,4,3,4,4,4,3,4,5,3,1,3,1,3,3,4,5,3,4,3,4,4,52.36,4.33,4.0,2.33,3.8,1
+313,Club Level,Half Season,2020-2023,Most Games (75%+),Social/Entertainment,35-44,4,4,5,4,5,4,4,4,4,3,4,2,3,4,3,1,3,4,4,5,4,4,5,3,3,41.18,4.33,3.4,3.0,4.4,0
+314,Loge,Full Season,2012-2015,Every Game,Corporate/Business,35-44,5,5,4,4,5,4,4,5,2,3,4,3,3,4,2,2,2,2,4,4,3,4,3,3,4,49.72,4.5,3.4,2.5,3.6,1
+315,Upper Bowl,Half Season,Original 2011,Every Game,Social/Entertainment,35-44,5,4,4,4,4,4,4,2,2,3,3,3,3,3,2,2,3,4,3,4,2,5,4,3,4,42.09,4.17,2.6,2.83,3.6,1
+316,Loge,Quarter Season,2020-2023,Most Games (75%+),Corporate/Business,35-44,4,5,5,3,3,4,4,3,5,3,2,4,3,3,3,3,3,3,4,4,3,3,4,4,4,43.89,4.0,3.4,3.0,3.6,1
+317,Lower Bowl,Full Season,2016-2019,Every Game,Corporate/Business,55+,5,5,4,5,4,3,5,3,4,2,4,4,3,4,3,1,2,4,4,5,4,2,4,4,3,32.09,4.67,3.4,2.83,3.8,0
+318,Lower Bowl,Mini Pack,2016-2019,Every Game,Social/Entertainment,35-44,5,4,5,5,4,4,3,3,3,2,4,4,2,2,4,3,3,4,4,3,4,4,2,4,4,36.25,4.33,3.2,3.0,3.4,1
+319,Lower Bowl,Full Season,2024-Present,Every Game,Social/Entertainment,25-34,4,4,4,3,4,3,5,3,2,1,4,4,2,3,3,4,2,5,2,4,4,4,3,3,3,37.84,4.0,2.8,3.17,3.4,0
+320,Loge,Quarter Season,Original 2011,Occasional (<50%),Die-Hard Fan,25-34,4,5,4,5,5,3,4,2,3,4,3,4,3,1,2,1,2,3,3,5,3,4,4,3,4,65.79,4.5,3.2,2.0,3.8,1
+321,Club Level,Half Season,2016-2019,Every Game,Corporate/Business,35-44,5,5,4,5,4,3,3,4,2,4,3,3,4,3,4,3,3,3,4,4,3,3,3,4,4,72.34,4.33,3.2,3.33,3.4,1
+322,Club Level,Full Season,2024-Present,Occasional (<50%),Corporate/Business,35-44,4,5,5,5,4,4,3,4,3,2,4,3,1,5,4,3,4,3,4,4,3,3,5,4,5,60.27,4.33,3.2,3.33,3.8,1
+323,Upper Bowl,Quarter Season,2016-2019,About Half,Die-Hard Fan,25-34,4,4,3,5,4,4,3,2,3,2,2,2,1,1,3,2,2,2,4,5,4,3,3,4,3,29.74,3.83,2.2,1.83,3.8,0
+324,Upper Bowl,Full Season,Original 2011,Every Game,Corporate/Business,45-54,5,4,5,5,4,5,4,4,4,3,4,3,4,2,2,2,3,3,4,3,4,3,3,4,4,36.12,4.5,3.6,2.67,3.4,1
+325,Club Level,Quarter Season,2024-Present,About Half,Corporate/Business,35-44,4,5,5,4,4,4,4,3,4,3,4,3,3,2,4,2,3,4,4,5,5,3,5,4,5,88.08,4.33,3.4,3.0,4.4,1
+326,Lower Bowl,Full Season,2016-2019,Most Games (75%+),Family Outing,25-34,4,5,5,5,3,2,4,5,5,2,3,4,3,3,2,2,1,5,3,3,4,5,5,3,4,42.15,4.33,3.8,2.67,4.0,1
+327,Suite,Full Season,2024-Present,Most Games (75%+),Corporate/Business,25-34,5,5,4,5,3,3,3,3,3,4,5,3,3,3,3,3,4,3,4,4,3,4,4,3,3,73.58,4.17,3.6,3.17,3.8,0
+328,Upper Bowl,Full Season,2020-2023,Every Game,Social/Entertainment,55+,3,4,4,4,5,4,4,4,2,2,4,4,4,2,5,3,2,4,4,5,3,3,3,3,4,28.97,4.0,3.2,3.33,3.6,1
+329,Club Level,Full Season,2020-2023,Occasional (<50%),Social/Entertainment,45-54,5,5,3,5,4,3,5,4,4,3,4,3,3,3,3,3,3,3,4,5,4,4,4,3,3,70.98,4.5,3.6,3.0,4.2,0
+330,Upper Bowl,Half Season,2012-2015,Every Game,Social/Entertainment,45-54,3,4,4,5,1,3,4,4,2,4,4,3,3,3,3,1,1,3,4,4,3,4,2,2,3,31.41,3.5,3.4,2.33,3.4,0
+331,Upper Bowl,Full Season,2016-2019,Occasional (<50%),Social/Entertainment,18-24,3,4,4,4,2,3,4,3,4,2,3,1,3,2,2,2,2,3,3,5,4,3,3,3,5,27.65,3.5,2.6,2.33,3.6,1
+332,Lower Bowl,Half Season,2024-Present,Occasional (<50%),Die-Hard Fan,45-54,4,5,5,5,3,3,3,3,4,2,4,4,2,1,5,1,3,2,4,5,4,3,4,4,4,52.52,4.17,3.4,2.33,4.0,1
+333,Club Level,Quarter Season,2024-Present,About Half,Corporate/Business,55+,4,4,5,4,5,5,4,3,3,4,4,4,2,3,2,3,4,4,5,3,3,4,4,4,4,80.74,4.33,3.6,3.0,3.8,1
+334,Lower Bowl,Mini Pack,2024-Present,Every Game,Social/Entertainment,35-44,2,4,5,5,4,4,4,4,4,3,3,2,2,3,2,3,3,4,5,4,3,3,3,3,3,46.21,4.0,3.2,2.83,3.6,0
+335,Lower Bowl,Quarter Season,2012-2015,Every Game,Social/Entertainment,25-34,4,4,4,4,5,3,5,4,4,3,3,3,2,2,4,2,2,4,3,4,3,4,4,4,3,47.96,4.33,3.4,2.67,3.6,0
+336,Suite,Mini Pack,2020-2023,Every Game,Corporate/Business,18-24,4,5,4,5,4,3,5,4,3,4,4,4,2,3,3,3,4,4,4,5,3,4,2,4,5,95.68,4.5,3.8,3.17,3.6,1
+337,Lower Bowl,Quarter Season,2016-2019,About Half,Die-Hard Fan,25-34,5,2,3,4,4,4,4,4,4,2,4,3,1,2,3,2,4,3,4,5,4,4,3,3,3,42.56,3.67,3.4,2.5,4.0,0
+338,Lower Bowl,Half Season,2020-2023,About Half,Social/Entertainment,35-44,3,2,4,4,4,4,5,3,3,3,4,4,3,3,4,3,2,2,2,2,3,3,2,3,3,44.03,3.67,3.4,2.83,2.4,0
+339,Loge,Mini Pack,Original 2011,About Half,Social/Entertainment,25-34,4,3,4,4,4,4,5,4,4,3,4,3,1,1,3,1,2,3,4,4,3,4,4,3,3,50.62,4.0,3.6,1.83,3.8,0
+340,Lower Bowl,Half Season,2016-2019,Most Games (75%+),Die-Hard Fan,35-44,4,4,4,5,4,3,4,3,4,3,3,4,2,2,2,2,1,4,3,5,4,4,3,3,4,43.89,4.17,3.4,2.17,3.8,1
+341,Lower Bowl,Half Season,2012-2015,Most Games (75%+),Corporate/Business,45-54,4,4,5,5,4,3,4,5,4,3,3,3,2,3,3,3,2,4,4,5,4,3,3,3,3,54.8,4.33,3.6,2.83,3.8,0
+342,Suite,Half Season,2016-2019,Occasional (<50%),Die-Hard Fan,45-54,5,5,4,5,4,5,4,5,5,2,4,3,2,1,3,2,2,3,4,4,3,4,5,4,5,92.61,4.5,3.8,2.17,4.0,1
+343,Upper Bowl,Half Season,2016-2019,Most Games (75%+),Social/Entertainment,35-44,4,3,4,3,3,3,4,3,4,3,3,3,2,2,4,3,2,4,3,4,4,4,4,3,3,50.51,3.5,3.2,2.83,3.8,0
+344,Upper Bowl,Mini Pack,2016-2019,About Half,Corporate/Business,25-34,5,3,3,4,5,3,4,4,3,3,4,3,2,2,2,2,3,2,4,4,4,4,5,4,5,28.65,4.0,3.4,2.17,4.2,1
+345,Upper Bowl,Mini Pack,2024-Present,Occasional (<50%),Social/Entertainment,25-34,4,5,3,4,4,3,4,3,2,3,2,3,2,1,3,5,2,4,3,4,3,4,4,3,4,31.45,4.0,2.6,2.83,3.6,1
+346,Suite,Half Season,Original 2011,About Half,Social/Entertainment,25-34,5,5,5,5,4,4,5,4,4,3,4,3,2,4,3,4,3,2,4,3,3,4,4,4,5,58.32,4.83,3.6,3.0,3.6,1
+347,Lower Bowl,Full Season,2016-2019,About Half,Corporate/Business,45-54,4,4,5,5,3,5,5,4,3,4,4,4,2,4,3,3,3,2,3,4,4,4,4,4,3,38.68,4.33,3.8,2.83,3.8,0
+348,Lower Bowl,Quarter Season,2012-2015,Every Game,Corporate/Business,45-54,4,4,4,4,4,2,4,3,4,4,3,4,4,3,1,1,1,4,3,4,2,2,5,3,2,36.58,4.0,3.6,2.33,3.2,0
+349,Lower Bowl,Half Season,2020-2023,Most Games (75%+),Corporate/Business,25-34,4,4,4,4,3,4,5,4,4,2,4,4,4,3,2,3,5,5,5,4,3,5,3,5,4,58.88,4.0,3.6,3.67,4.0,1
+350,Upper Bowl,Full Season,2024-Present,Most Games (75%+),Social/Entertainment,55+,4,3,5,5,3,4,4,3,4,3,2,2,3,3,4,3,2,2,2,4,3,4,4,3,4,30.95,4.0,2.8,2.83,3.4,1
+351,Upper Bowl,Half Season,2012-2015,About Half,Corporate/Business,35-44,4,3,5,5,4,4,5,5,4,3,3,1,3,3,3,4,2,3,5,4,3,5,4,4,4,40.31,4.33,3.2,3.0,4.2,1
+352,Loge,Full Season,2020-2023,Occasional (<50%),Die-Hard Fan,45-54,3,5,5,4,3,2,5,4,4,4,4,3,3,2,3,2,2,2,4,3,3,3,5,4,2,48.53,4.17,3.8,2.33,3.6,0
+353,Club Level,Half Season,Original 2011,Most Games (75%+),Social/Entertainment,18-24,3,5,4,4,3,4,5,3,3,2,4,3,3,2,2,2,1,3,4,5,4,4,4,4,4,66.64,4.0,3.0,2.17,4.2,1
+354,Upper Bowl,Full Season,Original 2011,Most Games (75%+),Die-Hard Fan,35-44,5,4,5,5,2,3,4,3,2,1,3,5,1,1,3,2,1,3,3,3,5,5,4,3,5,23.06,4.17,2.8,1.83,4.0,1
+355,Suite,Half Season,2020-2023,Occasional (<50%),Die-Hard Fan,25-34,5,5,4,5,4,5,5,4,5,3,4,3,2,2,4,1,1,5,4,4,4,3,4,4,3,84.07,4.67,3.8,2.5,3.8,0
+356,Upper Bowl,Full Season,2024-Present,Every Game,Die-Hard Fan,25-34,4,4,4,5,3,4,4,4,3,3,3,2,3,2,2,1,2,4,4,4,5,4,4,4,4,20.46,4.0,3.0,2.33,4.2,1
+357,Loge,Quarter Season,2016-2019,Most Games (75%+),Corporate/Business,25-34,4,5,5,5,4,4,4,5,3,2,3,4,3,2,3,3,3,3,3,4,3,3,5,4,3,33.78,4.5,3.4,2.83,3.6,0
+358,Club Level,Half Season,2020-2023,Occasional (<50%),Die-Hard Fan,55+,5,5,4,5,4,4,5,4,4,5,4,3,1,1,3,1,2,4,4,3,5,3,4,3,5,57.66,4.67,4.0,2.0,3.8,1
+359,Club Level,Half Season,2020-2023,Most Games (75%+),Corporate/Business,25-34,4,3,5,5,3,4,5,3,5,3,2,3,3,3,2,2,3,4,3,4,3,4,4,4,5,69.23,4.17,3.2,2.83,3.6,1
+360,Suite,Half Season,2020-2023,Most Games (75%+),Die-Hard Fan,25-34,4,5,5,5,4,3,3,4,3,3,5,3,3,3,3,3,2,4,3,2,3,4,5,3,5,62.44,4.33,3.6,3.0,3.4,1
+361,Loge,Mini Pack,2020-2023,Every Game,Corporate/Business,25-34,5,5,5,5,5,3,5,3,5,3,3,2,4,2,4,1,2,4,5,4,4,4,3,3,3,53.78,5.0,3.2,2.83,4.0,0
+362,Suite,Full Season,2016-2019,Most Games (75%+),Social/Entertainment,55+,5,5,5,4,4,4,5,3,3,2,4,4,1,2,4,3,2,1,3,5,4,3,3,4,3,79.41,4.67,3.2,2.17,3.6,0
+363,Suite,Half Season,2012-2015,Occasional (<50%),Social/Entertainment,35-44,5,5,4,5,5,4,4,3,2,2,3,5,3,3,2,3,2,2,4,5,4,5,4,3,4,65.66,4.67,3.0,2.5,4.4,1
+364,Upper Bowl,Full Season,2020-2023,About Half,Die-Hard Fan,45-54,4,5,5,5,4,3,5,3,3,2,3,3,2,1,1,4,1,4,4,3,3,5,4,4,4,34.27,4.67,2.8,2.17,3.8,1
+365,Upper Bowl,Full Season,2024-Present,About Half,Corporate/Business,35-44,4,4,5,5,2,5,5,2,3,4,3,3,3,2,3,3,3,4,3,4,3,5,3,3,2,31.69,4.17,3.0,3.0,3.6,0
+366,Lower Bowl,Half Season,2020-2023,About Half,Family Outing,25-34,5,4,4,4,4,5,5,3,4,3,4,5,2,1,3,4,3,4,4,5,4,3,4,4,5,59.77,4.33,3.8,2.83,4.0,1
+367,Upper Bowl,Full Season,2020-2023,Every Game,Die-Hard Fan,25-34,3,4,3,5,5,3,4,3,4,5,4,3,3,3,3,1,2,1,3,5,3,4,3,3,4,41.08,4.0,3.8,2.17,3.6,1
+368,Upper Bowl,Quarter Season,2012-2015,About Half,Social/Entertainment,45-54,5,5,4,5,4,4,4,4,4,2,4,3,2,3,3,3,2,2,4,4,2,4,4,3,4,10.11,4.5,3.4,2.5,3.6,1
+369,Upper Bowl,Full Season,2016-2019,Most Games (75%+),Die-Hard Fan,25-34,5,4,5,4,3,4,5,3,3,2,3,4,3,1,3,2,2,3,5,4,3,3,3,4,4,23.62,4.33,3.0,2.33,3.6,1
+370,Club Level,Full Season,2024-Present,About Half,Die-Hard Fan,35-44,4,5,3,5,5,4,3,4,4,4,3,5,2,2,4,1,3,4,4,3,4,5,4,4,2,43.25,4.17,4.0,2.67,4.0,0
+371,Lower Bowl,Full Season,2024-Present,Every Game,Social/Entertainment,25-34,4,5,5,5,5,5,3,4,2,4,4,2,3,3,3,4,3,4,4,4,3,3,5,5,4,40.57,4.5,3.2,3.33,3.8,1
+372,Lower Bowl,Half Season,2012-2015,Every Game,Social/Entertainment,35-44,5,4,3,5,4,4,5,3,4,3,4,2,2,2,3,3,1,3,4,3,2,4,4,4,5,46.14,4.33,3.2,2.33,3.4,1
+373,Suite,Quarter Season,2020-2023,Occasional (<50%),Corporate/Business,25-34,4,5,5,5,5,3,4,3,5,4,4,4,4,4,2,3,2,4,4,2,4,4,4,4,4,85.59,4.67,4.0,3.17,3.6,1
+374,Suite,Mini Pack,2012-2015,Every Game,Corporate/Business,35-44,5,4,4,4,5,5,4,3,3,2,3,3,4,2,3,1,2,3,3,5,4,5,4,4,4,81.2,4.33,2.8,2.5,4.2,1
+375,Lower Bowl,Quarter Season,2012-2015,Every Game,Social/Entertainment,35-44,4,3,4,5,4,3,4,4,2,3,3,1,2,3,3,2,3,3,5,4,4,4,4,4,3,46.05,4.0,2.6,2.67,4.2,0
+376,Lower Bowl,Full Season,2024-Present,Every Game,Die-Hard Fan,35-44,4,4,5,5,3,4,4,2,3,3,3,3,4,1,2,2,2,3,5,4,4,5,3,4,3,23.64,4.17,2.8,2.33,4.2,0
+377,Upper Bowl,Half Season,2012-2015,Most Games (75%+),Social/Entertainment,55+,4,5,3,3,5,3,4,3,2,2,3,3,2,3,3,1,2,3,3,4,3,4,3,3,4,43.08,4.0,2.6,2.33,3.4,1
+378,Lower Bowl,Full Season,2016-2019,Most Games (75%+),Social/Entertainment,35-44,5,3,3,5,5,4,3,3,2,2,4,3,3,4,4,1,2,2,4,4,5,3,4,3,4,42.6,4.0,2.8,2.67,4.0,1
+379,Loge,Quarter Season,Original 2011,Most Games (75%+),Die-Hard Fan,35-44,5,5,4,5,3,3,5,5,2,4,4,3,1,2,3,1,1,1,4,3,2,4,5,4,4,38.87,4.5,3.6,1.5,3.6,1
+380,Upper Bowl,Mini Pack,2024-Present,Occasional (<50%),Social/Entertainment,45-54,4,3,3,3,4,4,4,2,3,2,4,3,1,1,3,3,3,3,3,4,3,3,4,2,3,40.57,3.5,2.8,2.33,3.4,0
+381,Club Level,Full Season,2024-Present,Every Game,Family Outing,25-34,4,4,4,4,5,3,4,3,1,3,3,4,3,2,3,2,3,3,4,2,4,3,4,4,3,55.84,4.17,2.8,2.67,3.4,0
+382,Suite,Full Season,2020-2023,About Half,Social/Entertainment,25-34,4,4,5,5,4,4,5,4,5,2,3,3,5,4,2,1,2,4,4,5,4,4,3,3,3,82.86,4.5,3.4,3.0,4.0,0
+383,Loge,Full Season,2012-2015,Most Games (75%+),Die-Hard Fan,55+,4,4,4,5,4,5,4,5,5,4,4,4,1,2,3,2,2,4,4,4,3,4,4,3,4,42.66,4.17,4.4,2.33,3.8,1
+384,Upper Bowl,Half Season,2012-2015,Every Game,Social/Entertainment,35-44,4,4,3,4,5,5,3,1,3,3,4,3,1,2,4,2,2,2,4,4,5,3,5,4,4,43.66,3.83,2.8,2.17,4.2,1
+385,Lower Bowl,Mini Pack,2020-2023,Every Game,Social/Entertainment,25-34,5,3,4,5,4,2,4,4,2,2,5,2,3,3,3,2,3,4,4,4,3,2,2,3,3,56.72,4.17,3.0,3.0,3.0,0
+386,Upper Bowl,Full Season,2016-2019,Every Game,Social/Entertainment,25-34,3,3,4,4,5,3,5,3,4,2,5,5,4,4,3,3,1,2,4,4,3,4,3,4,3,36.07,4.0,3.8,2.83,3.6,0
+387,Lower Bowl,Mini Pack,Original 2011,About Half,Family Outing,55+,5,4,3,5,3,5,4,3,3,2,5,3,2,3,3,1,2,3,5,3,4,4,3,3,4,51.3,4.0,3.2,2.33,3.8,1
+388,Upper Bowl,Full Season,2016-2019,Every Game,Social/Entertainment,25-34,3,4,5,3,5,3,4,2,4,3,3,4,2,1,2,3,1,4,3,4,4,3,3,3,4,32.34,4.0,3.2,2.17,3.4,1
+389,Loge,Half Season,2016-2019,Every Game,Die-Hard Fan,35-44,4,5,4,5,5,3,4,4,3,3,4,4,2,1,2,1,4,3,4,4,5,2,3,3,4,55.6,4.5,3.6,2.17,3.6,1
+390,Lower Bowl,Half Season,2024-Present,Every Game,Corporate/Business,25-34,4,5,5,4,3,4,5,3,2,4,4,3,4,3,2,3,2,3,4,5,5,4,5,4,4,46.13,4.33,3.2,2.83,4.6,1
+391,Upper Bowl,Half Season,2024-Present,Occasional (<50%),Social/Entertainment,45-54,4,4,4,4,5,5,5,4,3,3,3,4,3,3,3,2,4,4,4,4,2,4,3,3,3,35.51,4.33,3.4,3.17,3.4,0
+392,Upper Bowl,Full Season,2020-2023,Every Game,Corporate/Business,45-54,4,3,3,5,4,4,5,3,2,3,4,4,3,2,2,3,2,4,3,5,3,4,4,3,3,28.02,4.0,3.2,2.67,3.8,0
+393,Club Level,Full Season,2020-2023,Every Game,Family Outing,35-44,5,5,5,5,3,4,5,4,3,3,4,2,3,2,4,2,2,3,5,4,4,4,3,3,3,66.95,4.67,3.2,2.67,4.0,0
+394,Upper Bowl,Half Season,2016-2019,Every Game,Social/Entertainment,45-54,5,3,4,4,3,5,5,3,4,3,3,2,2,3,3,2,3,3,3,3,5,4,3,2,4,34.17,4.0,3.0,2.67,3.6,1
+395,Loge,Quarter Season,2020-2023,Most Games (75%+),Family Outing,25-34,4,4,5,5,5,3,4,2,4,3,2,3,3,3,4,3,2,1,4,4,4,4,3,4,4,57.15,4.5,2.8,2.67,3.8,1
+396,Lower Bowl,Mini Pack,2020-2023,Most Games (75%+),Die-Hard Fan,25-34,5,4,3,5,3,3,4,4,3,2,5,3,2,1,3,1,4,3,5,4,3,2,4,3,4,49.74,4.0,3.4,2.33,3.6,1
+397,Suite,Half Season,2024-Present,About Half,Die-Hard Fan,35-44,4,5,5,4,5,3,3,3,3,3,5,3,3,2,3,3,2,3,4,4,4,2,3,4,3,79.22,4.33,3.4,2.67,3.4,0
+398,Upper Bowl,Quarter Season,2024-Present,About Half,Social/Entertainment,45-54,4,5,4,4,3,2,4,3,3,2,3,5,3,2,1,3,3,2,4,4,4,4,5,4,2,30.44,4.0,3.2,2.33,4.2,0
+399,Upper Bowl,Half Season,2020-2023,Most Games (75%+),Social/Entertainment,25-34,5,4,5,5,4,4,4,5,4,1,3,3,3,1,4,3,3,4,4,3,4,3,4,4,5,25.23,4.5,3.2,3.0,3.6,1
+400,Suite,Mini Pack,2024-Present,Most Games (75%+),Corporate/Business,25-34,5,5,5,5,4,4,5,4,5,3,5,4,4,4,2,3,4,2,3,5,4,5,3,4,4,79.39,4.83,4.2,3.17,4.0,1
+401,Lower Bowl,Full Season,2012-2015,Most Games (75%+),Social/Entertainment,45-54,5,4,4,3,4,3,5,3,3,4,4,2,3,3,3,1,2,3,3,4,3,4,4,3,4,48.73,4.17,3.2,2.5,3.6,1
+402,Club Level,Half Season,2016-2019,Every Game,Social/Entertainment,25-34,5,3,4,5,5,4,5,3,4,3,2,2,2,3,4,2,3,5,3,4,2,4,4,4,3,54.28,4.5,2.8,3.17,3.4,0
+403,Upper Bowl,Quarter Season,Original 2011,Every Game,Die-Hard Fan,55+,5,4,3,4,3,4,5,4,3,3,5,3,2,1,4,2,2,1,4,4,3,4,5,4,4,20.03,4.0,3.6,2.0,4.0,1
+404,Lower Bowl,Quarter Season,2020-2023,Most Games (75%+),Social/Entertainment,45-54,5,5,5,5,4,4,5,3,5,3,3,2,2,3,2,2,2,2,5,5,3,4,5,4,3,43.22,4.83,3.2,2.17,4.4,0
+405,Upper Bowl,Quarter Season,Original 2011,Occasional (<50%),Corporate/Business,35-44,5,5,4,5,4,3,3,3,4,2,4,4,3,2,3,2,2,3,4,4,4,4,3,4,5,44.46,4.33,3.4,2.5,3.8,1
+406,Upper Bowl,Full Season,2020-2023,Occasional (<50%),Social/Entertainment,35-44,4,5,4,4,4,4,4,3,5,3,3,1,2,3,3,2,2,3,3,3,3,3,4,3,4,28.18,4.17,3.0,2.5,3.2,1
+407,Upper Bowl,Mini Pack,2016-2019,About Half,Family Outing,35-44,5,4,4,5,4,3,4,3,2,2,2,4,1,3,3,1,1,2,4,4,4,3,4,3,4,29.41,4.33,2.6,1.83,3.8,1
+408,Lower Bowl,Quarter Season,2024-Present,Most Games (75%+),Corporate/Business,25-34,4,3,3,4,4,4,5,3,4,3,3,3,2,3,3,3,4,3,3,4,4,3,4,4,4,48.74,3.83,3.2,3.0,3.6,1
+409,Club Level,Full Season,2012-2015,Most Games (75%+),Die-Hard Fan,45-54,5,5,5,4,5,3,4,2,3,5,3,2,1,2,1,2,1,5,4,4,2,3,3,3,4,72.13,4.67,3.0,2.0,3.2,1
+410,Club Level,Half Season,2020-2023,Occasional (<50%),Social/Entertainment,45-54,5,3,5,5,4,1,4,3,3,2,4,4,2,2,5,2,4,3,4,4,5,4,4,4,4,76.3,4.33,3.2,3.0,4.2,1
+411,Club Level,Half Season,2024-Present,About Half,Die-Hard Fan,25-34,5,5,5,5,4,3,4,3,5,4,3,3,3,2,5,2,2,4,4,3,2,5,5,4,3,62.64,4.67,3.6,3.0,3.8,0
+412,Lower Bowl,Half Season,2024-Present,Every Game,Die-Hard Fan,45-54,5,4,3,3,5,3,5,3,1,3,4,3,1,2,2,2,3,2,3,3,4,4,4,4,4,35.05,4.17,2.8,2.0,3.6,1
+413,Upper Bowl,Full Season,Original 2011,Occasional (<50%),Social/Entertainment,45-54,4,2,4,5,4,4,5,3,3,3,3,5,3,2,3,1,2,3,3,3,3,3,5,3,4,35.71,4.0,3.4,2.33,3.4,1
+414,Club Level,Full Season,2016-2019,Most Games (75%+),Family Outing,35-44,5,5,5,5,5,3,4,3,4,3,4,4,2,3,3,2,2,3,4,4,4,3,4,3,3,69.71,4.83,3.6,2.5,3.8,0
+415,Club Level,Half Season,2020-2023,Most Games (75%+),Die-Hard Fan,25-34,3,4,5,4,5,4,4,3,3,3,4,3,3,2,4,4,2,1,3,4,4,3,5,3,4,60.89,4.17,3.2,2.67,3.8,1
+416,Club Level,Full Season,2016-2019,Occasional (<50%),Social/Entertainment,45-54,5,5,3,5,3,3,2,4,3,3,5,3,1,3,4,4,3,3,3,4,4,2,4,3,3,47.72,3.83,3.6,3.0,3.4,0
+417,Lower Bowl,Half Season,2012-2015,Every Game,Social/Entertainment,25-34,5,4,5,5,4,4,5,3,5,3,3,2,2,1,2,1,3,3,4,5,4,3,5,3,4,49.87,4.67,3.2,2.0,4.2,1
+418,Upper Bowl,Quarter Season,2016-2019,Most Games (75%+),Family Outing,25-34,5,4,4,3,3,3,5,4,3,3,4,3,1,3,2,3,2,4,4,5,3,5,4,4,3,45.34,4.0,3.4,2.5,4.2,0
+419,Loge,Full Season,Original 2011,About Half,Social/Entertainment,35-44,5,5,4,5,5,4,4,2,2,2,4,4,4,2,4,1,3,4,3,5,4,4,5,3,4,46.54,4.67,2.8,3.0,4.2,1
+420,Lower Bowl,Quarter Season,2016-2019,About Half,Die-Hard Fan,25-34,5,5,5,5,4,3,3,3,2,3,4,3,3,1,4,2,2,3,3,4,4,5,4,4,2,51.92,4.5,3.0,2.5,4.0,0
+421,Club Level,Half Season,2016-2019,About Half,Corporate/Business,35-44,5,4,5,5,5,4,3,5,4,2,4,2,2,3,4,2,3,4,3,4,3,3,4,4,5,55.96,4.5,3.4,3.0,3.4,1
+422,Club Level,Half Season,Original 2011,Most Games (75%+),Corporate/Business,35-44,5,5,2,5,5,2,3,3,3,3,4,3,3,3,5,3,3,1,4,4,2,2,3,4,4,70.46,4.17,3.2,3.0,3.0,1
+423,Lower Bowl,Quarter Season,2012-2015,Most Games (75%+),Die-Hard Fan,45-54,4,5,4,5,3,3,5,3,3,3,2,5,1,2,3,2,2,1,5,5,4,4,3,3,3,42.9,4.33,3.2,1.83,4.2,0
+424,Upper Bowl,Full Season,Original 2011,Every Game,Family Outing,55+,3,5,4,5,4,5,3,4,5,2,5,2,3,2,2,1,3,3,4,5,4,3,2,4,4,30.29,4.0,3.6,2.33,3.6,1
+425,Lower Bowl,Full Season,2024-Present,Every Game,Family Outing,25-34,5,5,3,4,4,2,3,3,4,2,3,3,2,2,4,1,1,3,3,3,4,3,4,4,2,42.19,4.0,3.0,2.17,3.4,0
+426,Loge,Half Season,2020-2023,Most Games (75%+),Corporate/Business,35-44,4,4,5,5,5,2,5,3,5,4,3,3,3,3,3,1,2,4,3,3,5,3,2,3,4,57.38,4.67,3.6,2.67,3.2,1
+427,Lower Bowl,Half Season,2012-2015,Occasional (<50%),Social/Entertainment,35-44,5,5,4,4,3,3,5,3,5,3,3,4,2,3,2,3,1,3,5,4,2,3,4,4,5,42.73,4.33,3.6,2.33,3.6,1
+428,Upper Bowl,Full Season,2012-2015,About Half,Family Outing,35-44,4,4,4,4,2,3,5,4,2,4,3,3,2,3,3,1,2,2,2,4,3,5,4,3,4,26.7,3.83,3.2,2.17,3.6,1
+429,Loge,Half Season,2012-2015,Most Games (75%+),Social/Entertainment,25-34,5,4,5,4,4,3,3,3,4,1,3,3,2,4,3,3,3,3,5,4,4,5,5,5,3,46.23,4.17,2.8,3.0,4.6,0
+430,Suite,Full Season,2024-Present,Most Games (75%+),Corporate/Business,55+,5,5,4,4,5,3,5,3,3,2,4,4,5,4,4,2,3,4,4,3,2,4,4,4,4,57.71,4.67,3.2,3.67,3.4,1
+431,Suite,Mini Pack,2020-2023,Every Game,Family Outing,35-44,3,5,4,4,5,4,4,4,3,3,4,3,2,2,3,2,2,3,3,5,4,3,5,3,3,74.76,4.17,3.4,2.33,4.0,0
+432,Suite,Half Season,2020-2023,About Half,Social/Entertainment,25-34,5,5,5,4,5,4,4,4,5,4,5,4,3,2,3,1,2,2,3,5,3,4,5,4,4,73.53,4.67,4.4,2.17,4.0,1
+433,Suite,Full Season,2012-2015,Most Games (75%+),Social/Entertainment,25-34,4,5,5,3,5,4,5,4,4,2,4,3,2,2,2,2,3,3,3,4,5,2,4,3,4,100.93,4.5,3.4,2.33,3.6,1
+434,Lower Bowl,Mini Pack,2016-2019,Every Game,Social/Entertainment,45-54,5,4,4,4,4,3,5,1,4,3,3,2,2,3,3,1,2,4,5,3,4,4,3,4,5,34.53,4.33,2.6,2.5,3.8,1
+435,Upper Bowl,Half Season,Original 2011,About Half,Social/Entertainment,35-44,3,5,3,5,4,3,2,4,4,3,5,4,3,3,3,2,1,3,4,3,3,4,4,3,4,29.6,3.67,4.0,2.5,3.6,1
+436,Club Level,Mini Pack,2020-2023,Every Game,Die-Hard Fan,18-24,4,4,3,5,5,2,3,4,5,3,4,2,3,4,3,1,2,3,3,3,4,5,4,3,3,48.45,4.0,3.6,2.67,3.8,0
+437,Loge,Half Season,2016-2019,Every Game,Social/Entertainment,35-44,3,5,5,5,4,4,4,2,2,2,5,3,3,3,4,2,3,3,5,4,5,4,3,4,3,47.43,4.33,2.8,3.0,4.2,0
+438,Suite,Quarter Season,2016-2019,Most Games (75%+),Die-Hard Fan,25-34,5,4,5,5,5,4,4,4,4,4,3,3,3,2,3,2,1,4,4,5,3,4,4,3,3,84.43,4.67,3.6,2.5,4.0,0
+439,Club Level,Quarter Season,2020-2023,About Half,Family Outing,55+,4,5,4,5,5,5,4,4,5,2,4,2,2,2,4,3,3,2,4,4,4,3,3,4,4,65.04,4.5,3.4,2.67,3.6,1
+440,Lower Bowl,Half Season,2016-2019,Most Games (75%+),Corporate/Business,55+,5,5,3,3,4,3,5,3,4,3,5,1,4,2,3,3,2,4,4,5,3,4,3,4,4,39.62,4.17,3.2,3.0,3.8,1
+441,Club Level,Mini Pack,2016-2019,Most Games (75%+),Social/Entertainment,55+,5,3,5,4,5,4,5,3,4,3,4,4,3,2,3,3,3,3,4,4,4,5,5,5,4,60.67,4.5,3.6,2.83,4.4,1
+442,Upper Bowl,Quarter Season,2012-2015,Every Game,Family Outing,55+,4,4,5,4,2,5,4,5,4,2,2,4,2,3,3,2,2,4,5,4,4,4,5,3,4,29.77,3.83,3.4,2.67,4.4,1
+443,Lower Bowl,Full Season,2024-Present,Every Game,Corporate/Business,25-34,4,5,4,5,4,4,5,4,4,2,2,4,2,2,3,3,3,2,2,5,3,5,4,3,3,48.61,4.5,3.2,2.5,3.8,0
+444,Upper Bowl,Full Season,Original 2011,Most Games (75%+),Family Outing,45-54,5,5,4,4,4,5,4,4,4,4,3,3,1,1,1,3,2,3,4,5,3,4,4,3,3,39.5,4.33,3.6,1.83,4.0,0
+445,Upper Bowl,Quarter Season,2012-2015,About Half,Die-Hard Fan,35-44,4,5,4,5,3,4,4,4,2,2,3,4,2,3,3,2,2,4,4,4,4,4,3,3,4,53.54,4.17,3.0,2.67,3.8,1
+446,Club Level,Full Season,2012-2015,Most Games (75%+),Social/Entertainment,18-24,4,5,4,4,4,4,5,3,3,3,5,1,3,3,4,2,2,3,3,5,4,4,4,3,5,81.95,4.33,3.0,2.83,4.0,1
+447,Upper Bowl,Mini Pack,2024-Present,Every Game,Die-Hard Fan,25-34,4,3,5,5,3,4,5,2,2,2,4,4,2,1,3,2,3,4,4,4,2,4,3,4,3,35.21,4.17,2.8,2.5,3.4,0
+448,Suite,Half Season,2016-2019,About Half,Die-Hard Fan,35-44,4,4,5,4,4,3,4,4,4,4,4,2,3,1,4,2,3,3,4,4,2,3,4,4,4,109.31,4.17,3.6,2.67,3.4,1
+449,Upper Bowl,Full Season,2020-2023,Every Game,Die-Hard Fan,25-34,3,5,5,4,4,2,4,3,2,2,3,3,3,2,2,3,2,3,3,3,3,4,3,3,4,35.2,4.17,2.6,2.5,3.2,1
+450,Lower Bowl,Mini Pack,2012-2015,Occasional (<50%),Corporate/Business,25-34,4,5,5,5,3,3,5,4,2,4,4,2,2,1,2,3,2,4,3,4,4,4,4,3,3,29.63,4.5,3.2,2.33,3.8,0
+451,Suite,Mini Pack,2020-2023,Every Game,Family Outing,55+,5,5,5,5,4,5,4,3,4,4,4,4,3,3,2,2,1,3,5,4,4,4,5,4,3,78.53,4.67,3.8,2.33,4.4,0
+452,Lower Bowl,Quarter Season,2020-2023,Most Games (75%+),Die-Hard Fan,25-34,3,5,4,4,4,4,5,4,5,3,5,2,1,2,3,2,3,4,4,5,3,5,4,4,4,51.01,4.17,3.8,2.5,4.2,1
+453,Suite,Half Season,2020-2023,About Half,Social/Entertainment,25-34,4,4,5,4,5,2,5,3,3,3,5,3,2,4,4,3,3,3,3,3,5,3,4,3,4,72.54,4.5,3.4,3.17,3.6,1
+454,Suite,Half Season,2020-2023,About Half,Family Outing,35-44,5,4,4,3,5,3,3,4,3,4,4,1,4,2,4,3,3,4,2,5,4,1,3,4,4,73.36,4.0,3.2,3.33,3.0,1
+455,Club Level,Quarter Season,2020-2023,Occasional (<50%),Corporate/Business,45-54,5,3,4,5,4,3,3,4,4,4,3,2,2,3,3,2,2,2,4,5,3,3,3,3,3,68.63,4.0,3.4,2.33,3.6,0
+456,Suite,Quarter Season,2016-2019,Occasional (<50%),Die-Hard Fan,55+,3,2,5,5,5,5,4,4,4,3,3,4,3,2,3,2,2,2,4,4,4,2,3,3,2,103.88,4.0,3.6,2.33,3.4,0
+457,Upper Bowl,Full Season,2016-2019,About Half,Family Outing,35-44,4,5,4,2,4,5,3,3,3,4,4,4,2,2,3,2,2,4,4,4,4,5,4,4,2,38.2,3.67,3.6,2.5,4.2,0
+458,Upper Bowl,Quarter Season,Original 2011,About Half,Corporate/Business,55+,4,4,2,3,2,3,3,4,4,2,4,3,3,3,3,2,4,3,5,4,2,3,4,4,4,45.98,3.0,3.4,3.0,3.6,1
+459,Upper Bowl,Full Season,2012-2015,Most Games (75%+),Family Outing,35-44,5,4,5,4,3,4,3,3,2,3,3,2,1,3,3,1,3,3,5,4,4,5,5,4,2,24.22,4.0,2.6,2.33,4.6,0
+460,Upper Bowl,Full Season,2020-2023,Most Games (75%+),Social/Entertainment,35-44,2,3,5,5,3,3,5,3,4,2,4,3,2,1,4,2,3,3,3,4,4,2,4,3,3,36.6,3.83,3.2,2.5,3.4,0
+461,Suite,Mini Pack,2020-2023,About Half,Family Outing,25-34,5,4,5,4,4,3,5,3,4,4,3,4,3,2,2,3,4,2,4,4,3,2,4,3,4,61.33,4.5,3.6,2.67,3.4,1
+462,Lower Bowl,Half Season,2016-2019,About Half,Social/Entertainment,45-54,5,4,5,4,3,4,5,3,3,3,3,3,3,2,4,3,4,2,3,4,3,5,4,4,4,45.42,4.33,3.0,3.0,3.8,1
+463,Loge,Quarter Season,2012-2015,Most Games (75%+),Corporate/Business,18-24,3,5,5,5,3,2,5,4,3,3,4,3,4,4,3,3,2,3,3,4,4,3,3,3,5,44.76,4.33,3.4,3.17,3.4,1
+464,Club Level,Full Season,2016-2019,Most Games (75%+),Social/Entertainment,45-54,5,5,4,4,4,2,4,3,5,4,5,3,3,1,3,2,2,4,4,2,4,3,2,3,3,74.02,4.33,4.0,2.5,3.0,0
+465,Club Level,Half Season,2016-2019,About Half,Die-Hard Fan,45-54,4,5,5,5,4,5,5,4,4,4,4,4,2,1,3,3,3,2,4,5,3,4,5,4,5,51.29,4.67,4.0,2.33,4.2,1
+466,Loge,Full Season,2020-2023,Most Games (75%+),Die-Hard Fan,18-24,4,4,4,5,4,3,5,4,3,3,4,3,2,3,3,1,3,5,4,4,4,4,3,4,4,46.99,4.33,3.4,2.83,3.8,1
+467,Lower Bowl,Full Season,2016-2019,Most Games (75%+),Family Outing,35-44,5,5,4,4,5,4,5,4,2,2,5,2,2,1,1,2,2,4,4,5,5,4,3,3,5,55.96,4.67,3.0,2.0,4.2,1
+468,Lower Bowl,Full Season,2012-2015,Most Games (75%+),Social/Entertainment,55+,4,5,4,5,4,4,4,3,5,2,4,4,3,3,2,3,2,3,4,4,2,3,4,4,3,48.47,4.33,3.6,2.67,3.4,0
+469,Club Level,Full Season,2020-2023,About Half,Social/Entertainment,35-44,4,5,4,5,5,3,5,4,5,4,3,2,3,3,2,4,1,3,4,5,4,4,4,4,4,91.38,4.67,3.6,2.67,4.2,1
+470,Lower Bowl,Mini Pack,2016-2019,Every Game,Corporate/Business,25-34,3,4,5,5,4,5,4,3,3,4,5,2,3,1,3,2,3,3,4,5,4,3,3,4,5,41.31,4.17,3.4,2.5,3.8,1
+471,Suite,Half Season,2012-2015,Occasional (<50%),Die-Hard Fan,25-34,5,2,4,4,5,4,5,3,3,3,5,3,3,2,2,3,2,2,5,5,4,4,3,4,4,72.45,4.17,3.4,2.33,4.2,1
+472,Loge,Quarter Season,Original 2011,About Half,Family Outing,55+,4,4,5,5,5,4,5,4,3,3,5,4,2,2,4,3,2,4,3,4,3,4,4,3,5,43.79,4.67,3.8,2.83,3.6,1
+473,Loge,Mini Pack,2020-2023,About Half,Social/Entertainment,45-54,5,3,5,4,4,3,5,4,5,3,4,3,4,2,3,2,3,5,4,3,5,3,4,3,4,43.47,4.33,3.8,3.17,3.8,1
+474,Lower Bowl,Full Season,2020-2023,Most Games (75%+),Social/Entertainment,25-34,3,5,4,5,4,4,4,4,3,5,3,2,4,2,5,3,3,3,4,3,3,3,5,4,3,30.21,4.17,3.4,3.33,3.6,0
+475,Upper Bowl,Half Season,2020-2023,Most Games (75%+),Corporate/Business,25-34,5,4,5,4,4,3,5,4,5,2,4,3,3,3,4,2,3,3,3,3,4,4,4,4,4,21.7,4.5,3.6,3.0,3.6,1
+476,Upper Bowl,Mini Pack,2020-2023,About Half,Corporate/Business,45-54,4,4,5,4,4,3,5,3,1,2,3,2,2,4,2,3,2,4,5,3,3,3,5,4,4,43.21,4.33,2.2,2.83,3.8,1
+477,Upper Bowl,Quarter Season,2020-2023,Most Games (75%+),Corporate/Business,25-34,4,3,4,4,4,5,5,3,3,3,3,3,3,3,4,3,3,4,5,5,3,4,2,3,4,29.89,4.0,3.0,3.33,3.8,1
+478,Upper Bowl,Quarter Season,Original 2011,About Half,Die-Hard Fan,35-44,4,4,4,4,4,3,4,2,4,3,5,5,1,1,3,1,2,4,3,4,3,4,4,4,4,28.08,4.0,3.8,2.0,3.6,1
+479,Lower Bowl,Quarter Season,2016-2019,Every Game,Die-Hard Fan,45-54,5,3,5,4,5,2,5,4,3,2,4,3,1,2,5,2,3,4,5,5,4,5,3,3,2,58.36,4.5,3.2,2.83,4.4,0
+480,Upper Bowl,Quarter Season,2016-2019,Most Games (75%+),Die-Hard Fan,45-54,4,5,4,4,5,5,5,3,2,4,2,3,4,3,2,2,1,4,3,4,3,5,4,3,3,27.51,4.5,2.8,2.67,3.8,0
+481,Suite,Half Season,2012-2015,Every Game,Social/Entertainment,35-44,5,5,5,5,4,3,5,5,2,2,3,4,2,3,2,1,2,3,4,4,3,4,5,3,5,61.92,4.83,3.2,2.17,4.0,1
+482,Club Level,Quarter Season,2012-2015,Most Games (75%+),Social/Entertainment,45-54,4,5,5,4,2,2,3,3,4,2,4,5,2,2,4,3,2,4,5,4,3,5,3,4,5,67.61,3.83,3.6,2.83,4.0,1
+483,Upper Bowl,Mini Pack,2020-2023,Most Games (75%+),Family Outing,45-54,5,4,3,4,4,3,5,4,5,4,3,4,2,3,3,1,3,4,4,5,2,4,3,4,3,32.9,4.17,4.0,2.67,3.6,0
+484,Lower Bowl,Mini Pack,2016-2019,Most Games (75%+),Die-Hard Fan,18-24,5,4,3,4,5,3,5,3,3,2,3,4,2,2,3,1,2,4,2,5,5,3,3,3,2,50.41,4.33,3.0,2.33,3.6,0
+485,Loge,Half Season,2020-2023,Every Game,Die-Hard Fan,35-44,5,5,4,4,5,3,3,4,4,3,4,3,2,2,4,3,3,3,3,5,4,4,5,4,3,62.75,4.33,3.6,2.83,4.2,0
+486,Upper Bowl,Half Season,2020-2023,Every Game,Die-Hard Fan,25-34,5,3,5,5,4,3,4,4,3,3,2,4,2,2,3,3,2,3,5,3,5,4,5,4,3,37.85,4.33,3.2,2.5,4.4,0
+487,Lower Bowl,Full Season,2012-2015,About Half,Die-Hard Fan,18-24,2,4,4,4,4,3,4,3,3,2,4,3,2,2,2,1,2,2,3,4,4,5,3,3,4,38.0,3.67,3.0,1.83,3.8,1
+488,Lower Bowl,Quarter Season,2016-2019,Every Game,Die-Hard Fan,55+,4,4,5,4,4,3,5,3,3,3,3,2,1,2,3,2,3,4,4,5,4,4,4,4,3,48.57,4.33,2.8,2.5,4.2,0
+489,Lower Bowl,Full Season,2020-2023,Occasional (<50%),Social/Entertainment,45-54,4,4,3,5,5,4,5,4,4,2,5,3,3,2,3,2,2,3,4,3,4,2,3,3,2,60.12,4.33,3.6,2.5,3.2,0
+490,Upper Bowl,Full Season,2024-Present,Most Games (75%+),Corporate/Business,18-24,4,3,4,4,4,3,5,3,3,3,3,3,2,3,4,3,4,2,4,3,3,4,2,4,2,38.26,4.0,3.0,3.0,3.2,0
+491,Club Level,Full Season,2012-2015,Every Game,Social/Entertainment,25-34,5,5,5,5,3,5,4,4,4,2,5,3,4,2,3,3,4,3,4,3,3,4,4,3,4,75.05,4.5,3.6,3.17,3.6,1
+492,Upper Bowl,Quarter Season,2024-Present,Occasional (<50%),Social/Entertainment,45-54,5,3,4,5,4,4,5,3,3,3,2,3,3,3,3,2,3,4,4,4,3,3,2,3,4,32.8,4.33,2.8,3.0,3.2,1
+493,Loge,Quarter Season,2012-2015,Most Games (75%+),Social/Entertainment,55+,5,5,4,3,4,4,5,2,4,3,5,2,3,4,3,2,3,3,3,4,5,5,3,4,4,42.84,4.33,3.2,3.0,4.0,1
+494,Upper Bowl,Mini Pack,2012-2015,About Half,Die-Hard Fan,18-24,5,4,5,5,4,5,5,3,3,2,3,4,3,4,3,2,3,3,3,3,3,5,5,4,4,37.05,4.67,3.0,3.0,3.8,1
+495,Club Level,Half Season,Original 2011,Every Game,Die-Hard Fan,25-34,4,5,5,2,4,4,4,5,3,3,4,5,1,4,4,3,1,1,3,4,4,4,4,3,4,69.51,4.0,4.0,2.33,3.8,1
+496,Loge,Mini Pack,2016-2019,Most Games (75%+),Die-Hard Fan,55+,5,4,4,5,3,3,4,4,4,4,3,4,3,3,2,3,1,2,3,5,4,4,3,3,3,41.53,4.17,3.8,2.33,3.8,0
+497,Upper Bowl,Full Season,2020-2023,Every Game,Die-Hard Fan,35-44,4,5,5,5,4,4,5,4,2,2,3,2,3,3,3,2,1,3,3,3,4,3,4,3,4,36.12,4.67,2.6,2.5,3.4,1
+498,Loge,Quarter Season,2020-2023,About Half,Corporate/Business,35-44,5,4,5,5,3,4,4,2,4,3,5,4,2,2,4,2,4,3,3,4,3,5,3,3,3,39.68,4.33,3.6,2.83,3.6,0
+499,Upper Bowl,Half Season,2024-Present,Every Game,Corporate/Business,45-54,3,5,5,4,4,4,5,2,3,3,3,1,3,2,4,1,4,3,5,4,3,4,3,3,5,25.22,4.33,2.4,2.83,3.8,1
+500,Lower Bowl,Full Season,2016-2019,Most Games (75%+),Die-Hard Fan,25-34,5,4,3,4,4,4,5,2,3,5,4,3,2,2,3,1,2,3,3,4,4,3,4,3,4,41.47,4.17,3.4,2.17,3.6,1
